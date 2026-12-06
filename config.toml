@@ -37,7 +37,7 @@ filter = true
 
 [[feeds]]
 name = "arXiv cs.CL"
-url = "https://export.arxiv.org/rss/cs.CL"
+url = "https://rss.arxiv.org/rss/cs.CL"
 filter = true
 max_items = 15
 
