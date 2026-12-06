@@ -25,5 +25,14 @@
     ],
     "pruned": 0,
     "total": 106
+  },
+  {
+    "at": "2026-12-06T23:15+09:00",
+    "new": 2,
+    "errors": [
+      "arXiv cs.CL: HTTP Error 403: Forbidden"
+    ],
+    "pruned": 0,
+    "total": 108
   }
 ]
