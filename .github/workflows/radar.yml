@@ -1,0 +1,67 @@
+name: AI 학습 레이더
+
+on:
+  schedule:
+    - cron: "7 22 * * *" # 매일 한국 시간 07:07 (UTC 22:07)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "digests/**"
+      - "learning_log.csv"
+      - "data/private_summary.json"
+      - "config.toml"
+      - "dashboard_template.html"
+      - "ai_radar.py"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  collect-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 피드 수집 + 대시보드
+        run: python ai_radar.py
+
+      - name: 수집 기록(data/) 커밋
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "data/ 변경 없음"
+          else
+            git commit -m "data: 피드 수집 $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M')"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Pages용 파일 준비
+        run: |
+          mkdir -p site
+          cp dashboard.html site/index.html
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

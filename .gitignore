@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+dashboard.html
+site/
+*.tmp
+learning_log_private.csv

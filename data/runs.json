@@ -1,0 +1,29 @@
+[
+  {
+    "at": "2026-12-06T14:39+09:00",
+    "new": 100,
+    "errors": [
+      "arXiv cs.CL: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    ],
+    "pruned": 0,
+    "total": 100
+  },
+  {
+    "at": "2026-12-06T14:42+09:00",
+    "new": 0,
+    "errors": [
+      "arXiv cs.CL: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    ],
+    "pruned": 0,
+    "total": 100
+  },
+  {
+    "at": "2026-12-06T20:21+09:00",
+    "new": 6,
+    "errors": [
+      "arXiv cs.CL: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    ],
+    "pruned": 0,
+    "total": 106
+  }
+]

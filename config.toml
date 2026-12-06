@@ -1,0 +1,61 @@
+# AI 학습 레이더 설정
+# 피드, 키워드, 주제 분류 기준을 여기서 바꿀 수 있어요.
+
+[settings]
+# 대시보드에 보여줄 기간 (일)
+window_days = 14
+# 피드 하나에서 한 번에 가져올 최대 글 수
+max_items_per_feed = 30
+# 저장해 둘 기간 (일). 오래된 글은 정리해요.
+keep_days = 120
+
+# 공식 RSS/Atom 피드만 써요. filter = true면 아래 키워드가 들어간 글만 가져와요.
+[[feeds]]
+name = "OpenAI 뉴스"
+url = "https://openai.com/news/rss.xml"
+filter = false
+
+[[feeds]]
+name = "Google AI 블로그"
+url = "https://blog.google/technology/ai/rss/"
+filter = false
+
+[[feeds]]
+name = "Hugging Face 블로그"
+url = "https://huggingface.co/blog/feed.xml"
+filter = false
+
+[[feeds]]
+name = "Simon Willison"
+url = "https://simonwillison.net/atom/everything/"
+filter = true
+
+[[feeds]]
+name = "GeekNews"
+url = "https://news.hada.io/rss/news"
+filter = true
+
+[[feeds]]
+name = "arXiv cs.CL"
+url = "https://export.arxiv.org/rss/cs.CL"
+filter = true
+max_items = 15
+
+[filter]
+# filter = true인 피드는 제목이나 요약에 이 단어가 하나라도 있어야 가져와요. (대소문자 무시)
+keywords = [
+  "AI", "LLM", "GPT", "Claude", "Gemini", "Gemma", "Llama", "Qwen", "DeepSeek", "Codex",
+  "agent", "에이전트", "RAG", "MCP", "prompt", "프롬프트", "fine-tun", "파인튜닝",
+  "인공지능", "생성형", "언어 모델", "언어모델", "바이브 코딩", "vibe coding", "multimodal", "멀티모달",
+  "eval", "benchmark", "벤치마크", "reasoning", "추론",
+]
+
+# 주제 분류: 제목·요약에 단어가 있으면 그 주제 태그를 붙여요. 여러 개 붙을 수 있어요.
+[topics]
+"모델 출시·성능" = ["release", "launch", "출시", "공개", "model", "모델", "benchmark", "벤치마크", "GPT-", "Claude", "Gemini", "Gemma", "Llama", "Qwen"]
+"에이전트·개발 도구" = ["agent", "에이전트", "MCP", "Codex", "Claude Code", "tool use", "도구", "coding", "코딩", "SDK", "API"]
+"기업 도입·AX" = ["enterprise", "기업", "business", "customer", "고객", "workflow", "업무", "AX", "adoption", "도입", "case study", "사례"]
+"RAG·평가" = ["RAG", "retrieval", "검색", "eval", "평가", "hallucination", "환각", "embedding", "임베딩"]
+"프롬프트·활용법" = ["prompt", "프롬프트", "tips", "팁", "how to", "guide", "가이드", "tutorial"]
+"정책·안전" = ["safety", "안전", "policy", "정책", "regulation", "규제", "alignment", "privacy", "보안", "security"]
+"연구" = ["paper", "논문", "arxiv", "research", "연구"]

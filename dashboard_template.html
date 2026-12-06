@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 학습 레이더</title>
+<style>
+  :root { --bg:#f4f3ef; --card:#fff; --ink:#1f2328; --muted:#6b7078; --line:#e3e1db; --accent:#1f7a4d; --accent2:#3b5bdb; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif; }
+  .wrap { max-width:1240px; margin:0 auto; padding:32px; }
+  h1 { margin:0 0 6px; font-size:26px; }
+  .sub { color:var(--muted); margin-bottom:24px; }
+  .grid { display:grid; gap:16px; }
+  .stats { grid-template-columns:repeat(4,1fr); margin-bottom:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  .stat .label { color:var(--muted); font-size:13px; }
+  .stat .num { font-size:28px; font-weight:700; }
+  .stat .hint { color:var(--muted); font-size:12px; }
+  .two { grid-template-columns:1.4fr 1fr; margin-bottom:16px; }
+  h2 { font-size:17px; margin:0 0 12px; }
+  .bars .row { display:flex; align-items:center; gap:10px; margin:6px 0; }
+  .bars .name { width:150px; font-size:14px; }
+  .bars .track { flex:1; height:16px; background:#eef0ec; border-radius:4px; overflow:hidden; }
+  .bars .fill { height:100%; background:var(--accent); border-radius:4px; }
+  .bars .val { width:28px; text-align:right; font-size:13px; color:var(--muted); }
+  .weeks { display:flex; align-items:flex-end; gap:8px; height:120px; }
+  .weeks .col { flex:1; max-width:56px; display:flex; flex-direction:column; align-items:center; gap:3px; }
+  .weeks .stack { width:100%; display:flex; flex-direction:column-reverse; height:90px; justify-content:flex-start; }
+  .weeks .a { background:#c9d8cf; }
+  .weeks .e { background:var(--accent2); }
+  .weeks .wk { font-size:11px; color:var(--muted); }
+  .legend { font-size:12px; color:var(--muted); margin-top:8px; }
+  .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 10px; vertical-align:-1px; }
+  .tabs { display:flex; gap:6px; margin-bottom:14px; }
+  .tabs button { border:1px solid var(--line); background:#fff; padding:7px 14px; border-radius:8px; cursor:pointer; font:inherit; }
+  .tabs button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; align-items:center; }
+  select, input[type=search] { font:inherit; padding:7px 10px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  input[type=search] { min-width:220px; }
+  .count { margin-left:auto; color:var(--muted); }
+  .item { padding:12px 0; border-top:1px solid var(--line); }
+  .item:first-child { border-top:none; }
+  .item a { color:var(--ink); font-weight:600; text-decoration:none; }
+  .item a:hover { text-decoration:underline; }
+  .meta { color:var(--muted); font-size:12px; margin:2px 0 4px; }
+  .tag { display:inline-block; font-size:11px; padding:1px 7px; border-radius:10px; background:#e8f1ec; color:var(--accent); margin-right:4px; }
+  .summary { font-size:13px; color:#454a52; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; color:var(--muted); font-weight:600; font-size:12px; padding:8px; border-bottom:1px solid var(--line); }
+  td { padding:10px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .digest { white-space:normal; }
+  .digest h3 { margin:18px 0 6px; font-size:16px; }
+  .digest h4 { margin:14px 0 4px; font-size:14px; }
+  .digest ul { margin:4px 0; padding-left:20px; }
+  .digest p { margin:6px 0; }
+  .empty { color:var(--muted); padding:16px 0; }
+  .foot { color:var(--muted); font-size:12px; margin-top:16px; }
+  .private-box { background:#f7f5ef; border:1px dashed #cfcabd; border-radius:10px; padding:12px 14px; margin-bottom:12px; font-size:13px; }
+  .private-box ul { margin:6px 0; padding-left:18px; }
+  .private-box .note { color:var(--muted); font-size:12px; }
+  .tag.priv { background:#fbe9e7; color:#b3261e; }
+  tr.priv td { background:#fffaf6; }
+  .table-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  .table-scroll table { min-width:760px; }
+  .scroll-hint { display:none; color:var(--muted); font-size:12px; margin-bottom:6px; }
+  .item a, .summary, .digest, td { overflow-wrap:break-word; }
+  #tab-log td:nth-child(1), #tab-log td:nth-child(2), #tab-log td:nth-child(6) { white-space:nowrap; }
+  @media (max-width:900px) { .stats { grid-template-columns:repeat(2,1fr); } .two { grid-template-columns:1fr; } }
+  @media (max-width:600px) {
+    body { font-size:14px; }
+    .wrap { padding:14px 12px; }
+    h1 { font-size:21px; }
+    .sub { font-size:12px; margin-bottom:14px; }
+    .grid { gap:10px; }
+    .stats, .two { margin-bottom:10px; }
+    .card { padding:14px; border-radius:10px; }
+    .stat .num { font-size:22px; }
+    .stat .hint { font-size:11px; }
+    h2 { font-size:15px; margin-bottom:8px; }
+    .bars .name { width:108px; font-size:12px; }
+    .weeks { gap:4px; }
+    .tabs { gap:4px; }
+    .tabs button { flex:1; padding:7px 6px; font-size:13px; }
+    .filters { gap:6px; }
+    .filters select { flex:1 1 40%; min-width:0; }
+    /* 16px 미만이면 iPhone이 입력할 때 화면을 확대해요 */
+    select, input[type=search] { font-size:16px; padding:6px 8px; }
+    input[type=search] { min-width:0; width:100%; flex:1 1 100%; }
+    .count { font-size:12px; }
+    table { font-size:13px; }
+    td { padding:8px 6px; }
+    .scroll-hint { display:block; }
+    #tab-log td:nth-child(3), #tab-log td:nth-child(4), #tab-log td:nth-child(5) { min-width:230px; }
+    .digest h3 { font-size:15px; }
+    .digest ul { padding-left:16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AI 학습 레이더</h1>
+  <div class="sub" id="sub"></div>
+
+  <div class="grid stats">
+    <div class="card stat"><div class="label">최근 소식</div><div class="num" id="s-items">0</div><div class="hint" id="s-items-h"></div></div>
+    <div class="card stat"><div class="label">직접 해본 실험</div><div class="num" id="s-exp">0</div><div class="hint" id="s-exp-h"></div></div>
+    <div class="card stat"><div class="label">주간 요약</div><div class="num" id="s-dig">0</div><div class="hint">/ai-weekly 로 작성</div></div>
+    <div class="card stat"><div class="label">실험에 쓴 시간</div><div class="num" id="s-min">0</div><div class="hint" id="s-min-h">분, 기록된 것만</div></div>
+  </div>
+
+  <div class="grid two">
+    <div class="card"><h2>주제별 소식 (최근)</h2><div class="bars" id="topics"></div></div>
+    <div class="card"><h2>주별 읽을거리와 실험</h2><div class="weeks" id="weeks"></div>
+      <div class="legend"><i style="background:#c9d8cf"></i>수집한 소식<i style="background:#3b5bdb"></i>직접 해본 실험 (높이 ×5)</div></div>
+  </div>
+
+  <div class="card">
+    <div class="tabs">
+      <button data-tab="feed" class="on">소식</button>
+      <button data-tab="log">실험 기록</button>
+      <button data-tab="digest">주간 요약</button>
+    </div>
+    <div id="tab-feed">
+      <div class="filters">
+        <select id="f-topic"><option value="">전체 주제</option></select>
+        <select id="f-source"><option value="">전체 출처</option></select>
+        <input type="search" id="f-q" placeholder="제목·요약 검색">
+        <span class="count" id="f-count"></span>
+      </div>
+      <div id="feed"></div>
+    </div>
+    <div id="tab-log" hidden>
+      <div class="private-box" id="private-box" hidden></div>
+      <div class="scroll-hint">표를 옆으로 밀어서 보세요 →</div>
+      <div class="table-scroll">
+        <table><thead><tr><th>날짜</th><th>주제</th><th>해본 것</th><th>결과</th><th>고객에게 주는 시사점</th><th>분</th></tr></thead><tbody id="log"></tbody></table>
+      </div>
+    </div>
+    <div id="tab-digest" hidden>
+      <div class="filters"><select id="d-pick"></select></div>
+      <div class="digest" id="digest"></div>
+    </div>
+  </div>
+  <div class="foot" id="foot"></div>
+</div>
+<script>
+const DATA = /*__DATA__*/null;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "#";
+
+function md(text) {
+  // 아주 단순한 마크다운: 제목, 목록, 굵게, 링크
+  const lines = esc(text).split(/\r?\n/);
+  let out = "", inList = false;
+  const inline = (s) => s.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  for (const l of lines) {
+    const li = l.match(/^\s*[-*]\s+(.*)/);
+    if (li) { if (!inList) { out += "<ul>"; inList = true; } out += `<li>${inline(li[1])}</li>`; continue; }
+    if (inList) { out += "</ul>"; inList = false; }
+    const h = l.match(/^(#{1,4})\s+(.*)/);
+    if (h) { const lv = Math.min(4, h[1].length + 2); out += `<h${lv}>${inline(h[2])}</h${lv}>`; }
+    else if (l.trim()) out += `<p>${inline(l)}</p>`;
+  }
+  if (inList) out += "</ul>";
+  return out;
+}
+
+function render() {
+  if (!DATA) { $("sub").textContent = "데이터가 없어요. python ai_radar.py 를 먼저 실행하세요."; return; }
+  const items = DATA.items || [], log = DATA.log || [], digests = DATA.digests || [];
+  $("sub").textContent = `마지막 갱신 ${DATA.generated_at} · 최근 ${DATA.window_days}일 소식 · 공식 RSS/Atom 피드만 수집, 제목·링크·짧은 요약만 저장`;
+  $("s-items").textContent = items.length;
+  $("s-items-h").textContent = `최근 ${DATA.window_days}일, 출처 ${new Set(items.map(i => i.source)).size}곳`;
+  const priv = DATA.private_summary || { total: 0, reasons: [] };
+  const pubCount = DATA.public_log_count ?? log.length;
+  $("s-exp").textContent = pubCount + priv.total;
+  $("s-exp-h").textContent = priv.total ? `공개 ${pubCount}건 · 비공개 ${priv.total}건` : "learning_log.csv 기준";
+  $("s-dig").textContent = digests.length;
+  $("s-min").textContent = log.reduce((a, r) => a + (parseInt(r.time_min, 10) || 0), 0);
+  $("s-min-h").textContent = priv.total && !DATA.private_included ? "분, 공개 기록만" : "분, 기록된 것만";
+
+  // 주제 막대
+  const counts = {};
+  for (const t of DATA.topics) counts[t] = 0;
+  for (const i of items) for (const t of i.topics || []) counts[t] = (counts[t] || 0) + 1;
+  const max = Math.max(1, ...Object.values(counts));
+  $("topics").innerHTML = Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([t, n]) =>
+    `<div class="row"><div class="name">${esc(t)}</div><div class="track"><div class="fill" style="width:${n / max * 100}%"></div></div><div class="val">${n}</div></div>`).join("");
+
+  // 주별
+  const weeks = DATA.weeks || [];
+  const wmax = Math.max(1, ...weeks.map(w => w.items + w.experiments * 5));
+  $("weeks").innerHTML = weeks.length ? weeks.map(w =>
+    `<div class="col" title="${esc(w.week)}: 소식 ${w.items}건, 실험 ${w.experiments}건"><div class="stack">
+      <div class="a" style="height:${w.items / wmax * 90}px"></div><div class="e" style="height:${w.experiments * 5 / wmax * 90}px"></div></div>
+      <div class="wk">${esc(w.week.slice(5))}</div></div>`).join("") : '<div class="empty">아직 기록이 없어요.</div>';
+
+  // 필터
+  for (const t of DATA.topics) $("f-topic").insertAdjacentHTML("beforeend", `<option>${esc(t)}</option>`);
+  for (const s of [...new Set(items.map(i => i.source))].sort()) $("f-source").insertAdjacentHTML("beforeend", `<option>${esc(s)}</option>`);
+  const draw = () => {
+    const t = $("f-topic").value, s = $("f-source").value, q = $("f-q").value.trim().toLowerCase();
+    const rows = items.filter(i => (!t || (i.topics || []).includes(t)) && (!s || i.source === s)
+      && (!q || (i.title + " " + i.summary).toLowerCase().includes(q)));
+    $("f-count").textContent = `${rows.length}건`;
+    $("feed").innerHTML = rows.length ? rows.map(i => `<div class="item">
+      <a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <div class="meta">${esc(i.source)} · ${esc((i.published || i.first_seen || "").slice(0, 10))}</div>
+      <div>${(i.topics || []).map(x => `<span class="tag">${esc(x)}</span>`).join("")}</div>
+      ${i.summary ? `<div class="summary">${esc(i.summary)}</div>` : ""}</div>`).join("") : '<div class="empty">조건에 맞는 소식이 없어요.</div>';
+  };
+  ["f-topic", "f-source"].forEach(id => $(id).addEventListener("change", draw));
+  $("f-q").addEventListener("input", draw);
+  draw();
+
+  // 비공개 기록: 공개 화면에는 개수와 사유만
+  if (priv.total) {
+    $("private-box").hidden = false;
+    $("private-box").innerHTML = `<b>비공개 기록 ${priv.total}건</b> · 원문은 공개하지 않고 개수와 사유만 보여줘요.
+      <ul>${priv.reasons.map(x => `<li>${esc(x.reason)} ${x.count}건</li>`).join("")}</ul>
+      <div class="note">공개 기준: 다른 사람의 저작물, 개인정보, 회사 내부 자료가 들어간 기록은 원문을 PC에만 두고 공개하지 않아요.` +
+      (DATA.private_included ? " (지금은 내 PC 화면이라 비공개 기록도 표에 함께 보여요.)" : "") + `</div>`;
+  }
+
+  // 실험 기록
+  $("log").innerHTML = log.length ? log.map(r => `<tr${r.private ? ' class="priv"' : ""}><td>${esc(r.date)}${r.private ? '<br><span class="tag priv">비공개</span>' : ""}</td><td>${esc(r.topic)}</td>
+    <td>${esc(r.what_i_tried)}${r.source_link ? ` <a href="${esc(safeUrl(r.source_link))}" target="_blank" rel="noopener">↗</a>` : ""}</td>
+    <td>${esc(r.result)}</td><td>${esc(r.takeaway_for_customers)}</td><td>${esc(r.time_min)}</td></tr>`).join("")
+    : '<tr><td colspan="6" class="empty">아직 기록이 없어요. Claude Code에서 /ai-log 로 남겨보세요.</td></tr>';
+
+  // 주간 요약
+  if (digests.length) {
+    digests.forEach((d, i) => $("d-pick").insertAdjacentHTML("beforeend", `<option value="${i}">${esc(d.name)}</option>`));
+    const showD = () => { $("digest").innerHTML = md(digests[+$("d-pick").value].markdown); };
+    $("d-pick").addEventListener("change", showD); showD();
+  } else {
+    $("d-pick").hidden = true;
+    $("digest").innerHTML = '<div class="empty">아직 주간 요약이 없어요. Claude Code에서 /ai-weekly 를 실행하세요.</div>';
+  }
+
+  document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b));
+    for (const t of ["feed", "log", "digest"]) $("tab-" + t).hidden = t !== b.dataset.tab;
+  }));
+
+  const r = (DATA.runs || []).slice(-1)[0];
+  if (r) $("foot").textContent = `최근 수집 ${String(r.at).slice(0, 16).replace("T", " ")}: 새 글 ${r.new}건, 저장 ${r.total}건` +
+    (r.errors && r.errors.length ? ` · 실패한 피드: ${r.errors.join(" / ")}` : " · 모든 피드 정상");
+}
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,1163 @@
+{
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "published": "2026-12-05T18:00+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://openai.com/index/expanding-ai-access-california-government": {
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Expanding AI access for California’s public servants",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "published": "2026-12-05T01:00+09:00",
+    "topics": [
+      "기업 도입·AX",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "published": "2026-12-04T09:00+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://openai.com/index/how-we-measure-alignment": {
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "How we measure alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "published": "2026-12-03T21:00+09:00",
+    "topics": [
+      "RAG·평가",
+      "정책·안전"
+    ]
+  },
+  "https://openai.com/business/customer-stories/intuit": {
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "published": "2026-12-03T23:00+09:00",
+    "topics": [
+      "기업 도입·AX",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://openai.com/business/customer-stories/pillsbury": {
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "published": "2026-12-03T17:00+09:00",
+    "topics": []
+  },
+  "https://openai.com/index/the-demand-for-frontier-intelligence": {
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "The demand for frontier intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "published": "2026-12-03T05:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "연구"
+    ]
+  },
+  "https://openai.com/business/customer-stories/leave-a-nest": {
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "published": "2026-12-03T05:00+09:00",
+    "topics": []
+  },
+  "https://openai.com/index/expanding-our-salesforce-partnership": {
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "published": "2026-12-02T10:05+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "published": "2026-12-02T17:00+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://openai.com/business/customer-stories/godaddy": {
+    "link": "https://openai.com/business/customer-stories/godaddy",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "published": "2026-12-02T09:00+09:00",
+    "topics": [
+      "정책·안전"
+    ]
+  },
+  "https://openai.com/business/customer-stories/momentic": {
+    "link": "https://openai.com/business/customer-stories/momentic",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Momentic builds software tests that adapt as products change",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "published": "2026-12-02T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Bringing dots to more people in ChatGPT",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "published": "2026-12-02T09:00+09:00",
+    "topics": []
+  },
+  "https://openai.com/index/openai-aws-reinvent-2026": {
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "published": "2026-12-02T01:30+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://openai.com/business/customer-stories/netomi-2026": {
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "published": "2026-11-30T17:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "People must remain in control of the future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "published": "2026-11-30T09:00+09:00",
+    "topics": [
+      "정책·안전"
+    ]
+  },
+  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
+    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "published": "2026-11-30T09:00+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
+    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "published": "2026-11-24T22:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://openai.com/index/searching-for-distant-planets-with-astra": {
+    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Searching for distant planets with Astra",
+    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+    "published": "2026-11-24T20:00+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://openai.com/business/customer-stories/ifood": {
+    "link": "https://openai.com/business/customer-stories/ifood",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "summary": "",
+    "published": "2026-11-24T09:00+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://openai.com/business/customer-stories/clay-plugins-openai": {
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "published": "2026-11-24T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://openai.com/business/customer-stories/intentful-dots": {
+    "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "How Intentful uses dots to make more time for growth",
+    "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "published": "2026-11-24T09:00+09:00",
+    "topics": [
+      "연구"
+    ]
+  },
+  "https://openai.com/index/introducing-shirudo": {
+    "link": "https://openai.com/index/introducing-shirudo",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+    "published": "2026-11-24T06:20+09:00",
+    "topics": []
+  },
+  "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": {
+    "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Connected intelligence for in-house legal",
+    "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+    "published": "2026-11-23T17:00+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://openai.com/business/customer-stories/richpanel-ai-customer-support": {
+    "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+    "published": "2026-11-23T17:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://openai.com/index/perplexity-and-intelligence": {
+    "link": "https://openai.com/index/perplexity-and-intelligence",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Perplexity and Intelligence",
+    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+    "published": "2026-11-22T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가"
+    ]
+  },
+  "https://openai.com/index/combatting-adversarial-distillation": {
+    "link": "https://openai.com/index/combatting-adversarial-distillation",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Combatting adversarial distillation",
+    "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+    "published": "2026-11-20T19:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://openai.com/business/customer-stories/hebbia": {
+    "link": "https://openai.com/business/customer-stories/hebbia",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+    "published": "2026-11-20T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://openai.com/index/introducing-medchembench": {
+    "link": "https://openai.com/index/introducing-medchembench",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "Can AI help scientists identify promising drug candidates?",
+    "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+    "published": "2026-11-20T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가"
+    ]
+  },
+  "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
+    "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-06",
+    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
+    "published": "2026-11-19T17:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": {
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "summary": "Mid-conversation instruction and tool changes preview",
+    "published": "2026-12-04T03:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": {
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "The latest AI news we announced in November 2026",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "published": "2026-12-04T02:00+09:00",
+    "topics": []
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+    "published": "2026-12-03T23:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": {
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "How agents are reshaping software engineering",
+    "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+    "published": "2026-12-01T02:00+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": {
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "published": "2026-12-01T00:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/": {
+    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+    "published": "2026-11-25T01:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX"
+    ]
+  },
+  "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/": {
+    "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "A more tailored Google Search that’s uniquely yours",
+    "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
+    "published": "2026-11-24T02:00+09:00",
+    "topics": []
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/": {
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Introducing Tool Retrieval in the Gemini API",
+    "summary": "Gemini spark on a space background",
+    "published": "2026-11-20T03:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/": {
+    "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+    "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
+    "published": "2026-11-20T02:00+09:00",
+    "topics": []
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/": {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "The Gemini app is now available on lower-memory Android devices.",
+    "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+    "published": "2026-11-19T02:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/": {
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Put Gemini to work for you",
+    "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
+    "published": "2026-11-18T02:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/": {
+    "link": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "New Ask Maps features to help with holiday travel and prep",
+    "summary": "tbd",
+    "published": "2026-11-16T23:00+09:00",
+    "topics": []
+  },
+  "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/": {
+    "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+    "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
+    "published": "2026-11-13T03:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/": {
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+    "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+    "published": "2026-11-12T03:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/": {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+    "summary": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
+    "published": "2026-11-12T01:00+09:00",
+    "topics": []
+  },
+  "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/": {
+    "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
+    "summary": "A portrait of Dr Nontobeko Ntombela, Senior Lecturer, Department of Curatorial, Public and Visual Cultures, Wits School of Arts, University of the Witwatersrand",
+    "published": "2026-11-11T18:00+09:00",
+    "topics": []
+  },
+  "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/": {
+    "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Gemini Intelligence: New features, on more devices",
+    "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
+    "published": "2026-11-11T04:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/": {
+    "link": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+    "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+    "published": "2026-11-10T23:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/": {
+    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Google Cloud launches Gemini for healthcare.",
+    "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+    "published": "2026-11-10T22:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/": {
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "summary": "Text \"Gemini Introducing Gemini Omni 1.2 Flash\" surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street",
+    "published": "2026-11-06T02:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "",
+    "published": "2026-12-05T00:30+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/qwen4": {
+    "link": "https://huggingface.co/blog/qwen4",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "summary": "",
+    "published": "2026-12-04T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/allenai/molmo3": {
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "summary": "",
+    "published": "2026-12-04T00:55+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/qvac/visionpsy2-blog": {
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "summary": "",
+    "published": "2026-12-03T14:01+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "summary": "",
+    "published": "2026-12-03T00:06+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/voice-code-bench": {
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "summary": "",
+    "published": "2026-12-02T09:00+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "summary": "",
+    "published": "2026-12-02T00:50+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "summary": "",
+    "published": "2026-12-01T07:15+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "summary": "",
+    "published": "2026-12-01T00:10+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/nvidia/autofa": {
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "summary": "",
+    "published": "2026-11-30T22:56+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
+    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Edge AI in wonderland",
+    "summary": "",
+    "published": "2026-11-30T20:16+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/agent-evals-on-the-hub": {
+    "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Evaluating agents entirely on the Hub",
+    "summary": "",
+    "published": "2026-11-28T09:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://huggingface.co/blog/video-trainium3": {
+    "link": "https://huggingface.co/blog/video-trainium3",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "summary": "",
+    "published": "2026-11-27T09:00+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
+    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "summary": "",
+    "published": "2026-11-26T20:37+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/training-swarms": {
+    "link": "https://huggingface.co/blog/training-swarms",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "summary": "",
+    "published": "2026-11-26T09:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "RAG·평가",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
+    "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "summary": "",
+    "published": "2026-11-25T09:00+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/agentic-evals": {
+    "link": "https://huggingface.co/blog/agentic-evals",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "How to build and maintain an agentic evaluation",
+    "summary": "",
+    "published": "2026-11-23T09:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "RAG·평가",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://huggingface.co/blog/inkling2mini": {
+    "link": "https://huggingface.co/blog/inkling2mini",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+    "summary": "",
+    "published": "2026-11-20T09:00+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/harness-adapters-at-scale": {
+    "link": "https://huggingface.co/blog/harness-adapters-at-scale",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+    "summary": "",
+    "published": "2026-11-20T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin": {
+    "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+    "summary": "",
+    "published": "2026-11-19T04:54+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": {
+    "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Why your fine-tuning job takes longer than the FLOPs say",
+    "summary": "",
+    "published": "2026-11-19T03:53+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/moe-expert-streaming": {
+    "link": "https://huggingface.co/blog/moe-expert-streaming",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+    "summary": "",
+    "published": "2026-11-18T09:00+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/rumble-2-flash": {
+    "link": "https://huggingface.co/blog/rumble-2-flash",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+    "summary": "",
+    "published": "2026-11-18T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/openrouter": {
+    "link": "https://huggingface.co/blog/openrouter",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+    "summary": "",
+    "published": "2026-11-16T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
+    "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+    "summary": "",
+    "published": "2026-11-13T04:07+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/3d-lora-finetuning": {
+    "link": "https://huggingface.co/blog/3d-lora-finetuning",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+    "summary": "",
+    "published": "2026-11-12T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://huggingface.co/blog/qvac/botpsy": {
+    "link": "https://huggingface.co/blog/qvac/botpsy",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+    "summary": "",
+    "published": "2026-11-11T14:01+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://huggingface.co/blog/token-pooling": {
+    "link": "https://huggingface.co/blog/token-pooling",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+    "summary": "",
+    "published": "2026-11-11T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가"
+    ]
+  },
+  "https://huggingface.co/blog/hub-gcp-marketplace": {
+    "link": "https://huggingface.co/blog/hub-gcp-marketplace",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+    "summary": "",
+    "published": "2026-11-10T09:00+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/decision": {
+    "link": "https://huggingface.co/blog/decision",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-06",
+    "title": "Decision Models in Hugging Face",
+    "summary": "",
+    "published": "2026-11-10T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/5/datasette-agent/": {
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts…",
+    "published": "2026-12-06T08:57+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/5/datasette-llm/": {
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "datasette-llm 0.2a0",
+    "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like…",
+    "published": "2026-12-06T08:12+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/4/talk-python/": {
+    "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty o…",
+    "published": "2026-12-05T08:54+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/4/november/": {
+    "link": "https://simonwillison.net/2026/Dec/4/november/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "November sponsors-only newsletter",
+    "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for…",
+    "published": "2026-12-05T03:48+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/3/matthew-prince/": {
+    "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "Quoting Matthew Prince",
+    "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the J…",
+    "published": "2026-12-03T14:06+09:00",
+    "topics": []
+  },
+  "https://simonwillison.net/2026/Nov/30/week-progress/": {
+    "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "Week Progress",
+    "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress thr…",
+    "published": "2026-12-01T04:57+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Nov/29/lennys-podcast/": {
+    "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+    "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point…",
+    "published": "2026-11-30T08:58+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely…",
+    "published": "2026-11-29T02:45+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://simonwillison.net/2026/Nov/27/datasette-charts/": {
+    "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "datasette-charts 0.4a0",
+    "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of fricti…",
+    "published": "2026-11-28T08:57+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://simonwillison.net/2026/Nov/27/datasette-mcp/": {
+    "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "datasette-mcp 0.4",
+    "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+    "published": "2026-11-27T09:26+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/": {
+    "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "Quoting Jack Despain Zhou",
+    "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credent…",
+    "published": "2026-11-27T00:09+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://simonwillison.net/2026/Nov/26/hn-50651685/": {
+    "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-06",
+    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt…",
+    "published": "2026-11-26T14:08+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "P-256은 아마도 안전하지 않을 것이다",
+    "summary": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성 이 있지만, 이를 설명하는 공개 논문은 없으며 현재 근거는 암시와 간접 전언에 머물러 있음 OpenAI의 암호 해독 관련 연구 자제 지시 보도와 주요 기업의 공동 성명이 이어지면서, 양자컴퓨터뿐 아니라 AI를 활용한 고전적 공격 에 대한 우려가 커짐 암호학적 ‘해독’은 실용적인 키 탈취와 같지 않음 . 공격 연산량이 크게 줄어도 여전히 실행하기 어려울 수 있으며, 실제 공격 비용과 필요한 조건은 알려지지 않음 Curve25519와 다른 ECC 기법까지 영향을 받는지…",
+    "published": "2026-12-06T10:33+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "기업을 위한 코딩 에이전트 보안 가이드",
+    "summary": "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위 를 함께 줄여야 함 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 행동하므로, 개발자 전체 권한 대신 작업별 최소 권한과 짧은 수명의 자격 증명이 필요함 Claude Code의 판단 계층은 의심스러운 입력과 행동을 검사하고, 권한 규칙과 훅, 샌드박스, 외부 통신 허용 목록은 실행 가능한 행동의 경계를 제한함 기본 설정을 배포하는 것과 개발자가 바꿀 수 없도록 잠그는 것은 다르며, 클라우드 …",
+    "published": "2026-12-06T10:10+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX",
+      "프롬프트·활용법",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+    "summary": "Rust 확산은 개발자가 모두 Rust로 전향하는 흐름이라기보다, 기존 언어를 유지하면서 그 코드를 처리하는 도구를 바꾸는 형태 로도 진행 중임 Elian Codes는 코딩 에이전트가 낯선 언어의 진입 부담을 줄이고, 생성한 코드를 검증하는 도구의 가치를 높이면서 언어 선택에서 감수할 비용도 달라질 수 있다고 봄 Laravel Rust는 익숙한 프레임워크의 개발 방식을 다른 언어로 확장하지만, 기존 PHP 프레임워크를 대체하지 않는 별도의 베타 프로젝트 임 도구의 속도와 검증 능력은 중요하지만, 모든 애플리케이션을 Rust로 재작성…",
+    "published": "2026-12-06T09:50+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "RSS는 여전히 잘 작동한다",
+    "summary": "RSS 생태계 에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음 읽기 방식 도 다양함. 시간순 정렬과 추적 없는 읽기를 고집하는 도구부터 AI 요약, 중복 기사 통합, 규칙 기반 필터링을 제공하는 서비스까지 공존함 RSSHub와 RSS-Bridge 는 피드가 없는 사이트를 구독 대상으로 바꾸며, 뉴스레터를 피드로 변환하거나 저장한 링크를 개인 피드로 보내는 도구도 있음 OPML 은 구독 목록 이동을 지원하고, Google Reader/Fever 호환…",
+    "published": "2026-12-06T09:44+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
+    "summary": "ESLint 유지관리자 nzakas는 팀의 작업 여력과 JavaScript 플러그인 생태계를 고려하면 Rust 전면 재작성보다 기존 JavaScript 코드의 성능 개선 이 현실적인 경로라고 판단함 ESLint에는 전임 유지관리자가 없으며, 모두 여가 시간에 기여하므로 기존 유지보수와 전면 재작성을 병행할 여력이 없음 가장 활발한 팀원도 주당 약 10시간을 투입하고, 대부분은 그보다 훨씬 적게 작업함 AI를 사용하더라도 전면 재작성에는 상당한 작업과 조율, 검증이 필요함 Rust 전환은 JavaScript와 TypeScript에 전…",
+    "published": "2026-12-06T07:32+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+    "summary": "Mistral의 Vibe 는 기존 Le Chat을 계승해 업무용 AI 채팅 어시스턴트와 코딩 에이전트를 하나로 통합한 제품임 Le Chat의 대화, 설정, 요금제는 그대로 이어짐 팀의 지식과 도구를 활용해 장시간 작업을 수행하고, 코드 작성부터 테스트와 배포까지 지원함 코딩 작업에서는 여러 파일에 걸친 기능 을 테스트, 타입, 문서와 함께 만들 수 있음 기존 패턴과 프레임워크에 맞는 테스트를 생성하고 실행함 비동기 에이전트 가 팀이 오프라인인 동안 코드를 작성하고 테스트한 뒤 PR을 열 수 있음 서비스, API, 모듈 간 구조와 팀…",
+    "published": "2026-12-06T05:32+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
+    "summary": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다. 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다. thrift-mode는 서브에이전트 호출을 보고 이렇게 나눕니다. 찾기·목록·세기 → Haiku(읽기 전용) 이동·이름 바꾸기·집계·서식 → Sonnet 판단·설계·검토·구현·글쓰기 → 지금 모델 그대로 판단 낱말이 하나라도 있으면 비싼 쪽에 둡니다. 틀려도 품질 쪽으로 틀리게 했습니다.…",
+    "published": "2026-12-06T02:41+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+    "summary": "Freehand 는 작업 방식과 도구 사용, 메모리 관리를 모델이 직접 결정하게 하는 범용 에이전트 하네스로, 최상위 모델 평가에서 개발사 공식 하네스보다 높은 점수와 낮은 비용을 기록함 5개 영역, 3개 최상위 모델 계열의 11개 평가 설정 모두에서 공식 하네스인 Codex, Claude Code, Gemini CLI보다 점수가 높았으며, 평균 5.1점 향상과 비용 49% 절감 을 달성함 통제된 조건에서 나란히 재실행한 비교에서도 평균 실행 시간이 가장 짧았으며, 다른 하네스는 각각 17~62% 더 오래 걸림 기존 하네스는 모델이…",
+    "published": "2026-12-06T01:32+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=38459&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38459&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "Show GN: HTML Review Bridge – AI 코딩 에이전트에게 브라우저 화면 피드백을 바로 넘기는 로컬 메뉴바 앱",
+    "summary": "AI 코딩 에이전트로 HTML 프로토타입이나 대시보드, 리포트를 만들다가 원치 않는 문장, 글, UI를 발견하면 어떻게 하나요? 클로드라면 아티팩트의 코멘트로 금세 해결할 수 있지만, 그렇지 않은 경우도 많죠. 특히 브라우저에서 미세한 레이아웃 깨짐을 발견할 때마다 스크린샷을 붙여 넣고 설명을 남기는 게 몹시 번거롭습니다. 이 흐름을 줄이려고 macOS / Windows용 오픈소스 메뉴바 유틸리티 HTML Review Bridge 를 만들었습니다. 핵심 설계 포인트 브라우저를 바꾸지 않는 2-Tier 하이브리드 캡처 화면 오버레이…",
+    "published": "2026-12-06T19:44+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38458&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38458&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "Claude에게 100달러짜리 드론과 몇 가지 지시를 줘봤다",
+    "summary": "Claude와 Ryze Tello 드론 을 연결해, 참조 이미지로 주어진 벽의 그림을 찾아 카메라 중앙에 맞추도록 하는 기초적인 개념 증명을 진행함 Claude는 직접 명령을 보내지 않고 도구를 호출하며, 하네스(harness) 가 깊이 추정과 충돌 방지 검사를 거쳐 이동 허용 여부를 판단함 영상에서 판단까지 6초가 조금 넘게 걸리고 실제 이동까지 합치면 단계당 약 9초 가 필요했으며, Claude의 판단 시간 5.6초가 가장 큰 비중을 차지함 드론에는 실시간 제어 와 크기/무게/전력 제약이 있어, 범용 로보틱스 모델을 활용하더라도…",
+    "published": "2026-12-06T19:33+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38457&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38457&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "Show GN: foldmux - 접으면 pane 하나, 펼치면 tmux 분할 그대로 보이는 폴더블용 tmux 클라이언트",
+    "summary": "갤럭시 폴드로 서버 tmux에 붙어 코딩 에이전트를 지켜볼 일이 많은데, 기존 SSH 앱은 접고 펴는 걸 고려하지 않아서 커버 화면에선 글자가 너무 작고 펼치면 배치가 어긋났어요. 그래서 폴드에 맞춘 tmux 클라이언트를 만들었어요. 접으면: 보고 있는 pane을 tmux에서 확대해 커버 화면 너비를 다 씁니다. 스와이프로 다음 창. 펼치면: tmux 배치 그대로 모든 pane이 실시간으로 보이고, 경계를 끌어 크기를 바꿉니다. tmux control mode로 붙어서 화면 캡처가 아니라 pane마다 진짜 터미널로 그립니다. 직접…",
+    "published": "2026-12-06T19:21+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38455&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38455&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "MAI Transcribe 2.5 - 1시간 분량의 음성을 6초 미만에 받아쓰는 모델",
+    "summary": "회의나 통화 녹음에서 누가 무슨 말을 했는지 구분해 텍스트로 옮기는 Microsoft의 음성 모델. 화자 분리 성능, 처리 속도를 개선 전문 용어, 잡음이 있는 통화, 여러 사람이 참여하는 회의처럼 단어 하나하나가 중요한 작업을 대상으로 설계 한국어를 포함한 65개 언어 와 자동 언어 감지를 지원하며, 이전 모델 대비 단어 오류율이 상대적으로 23% 줄어듦 키워드 바이어싱 으로 제품명이나 의약품명처럼 잘못 알아듣기 쉬운 용어를 요청당 최대 1만 개까지 인식에 반영 할 수 있음 화자 분리 성능도 개선돼, 영어 회의 벤치마크 NOTSO…",
+    "published": "2026-12-06T18:34+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=38451&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38451&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "Show GN: SWC anyformat - Rust로 만든 Node.js/Python용 웹 파일 포맷 처리 라이브러리",
+    "summary": "SWC를 만든 강동윤입니다. 2018년 전부터 SWC가 웹에서 쓰는 것 대부분을 지원하게 하고 싶었는데, 필요한 코드가 너무 많아서 미뤄 왔습니다. Rust 생태계가 성숙하고 AI 도구가 나오면서 이제 할 수 있겠다고 판단했고, 그 결과물이 anyformat입니다. 어릴 때 Windows에서 Python을 쓰면서, 패키지 하나를 설치하려고 C 컴파일러와 시스템 라이브러리를 맞추느라 고생한 기억이 있습니다. 그래서 anyformat은 시스템 의존성 없이 패키지만 설치하면 바로 동작하도록 만들었습니다. Windows, macOS, Li…",
+    "published": "2026-12-06T17:18+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38448&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38448&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-06",
+    "title": "에이전트 메모리의 쓰라린 교훈",
+    "summary": "에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 탐색 하는 방식이 주요 메모리 벤치마크에서 전용 메모리 시스템과 대등하거나 더 나은 결과를 냄 DolphinBench에서 동일한 GPT-5.6 Luna를 사용한 원본 로그 방식은 정확도 85.7%, 비용 4.73달러 로, Graphon의 84.0%, 11.84달러보다 높은 정확도와 낮은 비용을 기록함 모델 역량이 높아질수록 로그 검색 성능도 개선됐으며, 작업 사이에 위키를 정리하는 방식은 작은 모델에는 도움이 됐지만 가장 강력한 모델에서는 추가 이득이 없었음 핵심은 미래 질…",
+    "published": "2026-12-06T14:34+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  }
+}
