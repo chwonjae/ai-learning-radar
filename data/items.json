@@ -1870,5 +1870,28 @@
       "에이전트·개발 도구",
       "연구"
     ]
+  },
+  "https://news.hada.io/topic?id=38658&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38658&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-09",
+    "title": "Show GN: 하루치 - Claude Code 세션, 커밋, 브라우저 기록을 모아 일일 보고로 정리하는 로컬 도구",
+    "summary": "하루치는 내 컴퓨터에 남은 Claude Code 대화 기록, git 커밋, 크롬 방문 기록을 날짜별로 모아 캘린더에 쌓고, 그날 한 일을 프로젝트별 일일 보고로 정리해 주는 오픈소스 도구예요. 제가 직접 만들어서 매일 쓰고 있어요. Node 22.13 이상이 있으면 아래 명령어 한 줄로 설치 가능해요 npx -y github:Mode1221/haruchi install Node가 없거나 터미널이 낯설면, README의 \"Node가 없거나 터미널이 낯설다면\"에 있는 글을 Claude Code에 붙여 넣으면 대신 설치해 줘요 사용방법…",
+    "published": "2026-12-09T14:58+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38657&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-09",
+    "title": "Show GN: hometty - 안드로이드 홈 화면을 터미널로 바꿔주는 런처",
+    "summary": "안드로이드 홈 런쳐를 GUI가 아니라 터미널로 바꿔주는 CLI 런쳐입니다. T-UI Console Launcher 를 2016년부터 10년째 사용하고 있는데, 7년 가까이 유지보수가 끊겨서 플레이스토어에서도 사라진 지 오래라 LLM으로 새로 작성했습니다. 실제로 BusyBox ash 쉘을 런쳐 안에서 실행하여 앱 이름과 명령을 입력해 실행하는 방식입니다. 자주 쓰는 명령은 alias를 걸어두면 한두 글자만으로 실행할 수 있습니다. 탭 자동완성도 가능합니다. alias cr='chrome' alias kk='카카오톡' alias gf…",
+    "published": "2026-12-09T14:50+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
   }
 }
