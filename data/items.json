@@ -2773,5 +2773,177 @@
       "RAG·평가",
       "연구"
     ]
+  },
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-12",
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "published": "2026-12-12T04:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://openai.com/business/customer-stories/mozilla-firefox-security": {
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-12",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "published": "2026-12-11T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/training-swarms-part-2": {
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-12",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "summary": "",
+    "published": "2026-12-11T09:00+09:00",
+    "topics": []
+  },
+  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": {
+    "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-12",
+    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you…",
+    "published": "2026-12-12T08:52+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": {
+    "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-12",
+    "title": "GPT-6.3 Astra",
+    "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analys…",
+    "published": "2026-12-12T07:30+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/11/datasette-graphql/": {
+    "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-12",
+    "title": "datasette-graphql 3.2a0",
+    "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+    "published": "2026-12-12T06:16+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+    "summary": "AI를 배울 수 있는 책 을 추천받고자 함 AI에 대한 호기심에서 읽을 자료를 찾고 있음 원하는 자료는 AI 학습을 위한 기술 서적 임 책뿐 아니라 논문 도 추천 대상에 포함됨 수학적 세부 사항 까지 깊이 파고드는 자료를 특히 원함 원하는 학습 자료 AI 학습용 책이나 논문 추천을 요청함 호기심에서 자료를 찾고 있으며, 수학적 세부 사항을 깊이 다루는 자료 가 가장 바람직함",
+    "published": "2026-12-12T20:37+09:00",
+    "topics": [
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+    "summary": "Crush 는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트임. 1.0에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널 을 추가함 긴 세션을 압축할 때 최근 대화는 원문 그대로 두고 오래된 대화만 요약 함. 컨텍스트가 차면 오래된 도구 출력도 줄임 내장 명령 도구 Turtle 이 모든 지원 플랫폼에서 기본 활성화되어, cp , grep , sed 같은 명령을 운영체제에 관계없이 같은 방식으로 사용할 수 있음 새 메뉴에서 각 작업 모드의 기능을 확인하고 전환할 수 있으며,…",
+    "published": "2026-12-12T15:38+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
+    "summary": "GPT-6.3 Astra 가 최대 추론 노력(max) 설정에서 Artificial Analysis Intelligence Index 64점으로 2위 를 기록함. Claude Fable 5.2보다 1점 낮고 GPT-6.2 Astra보다 2점 높음 AA 종합 평가의 최대 추론 설정에서 과제당 비용은 Astra 6.13달러, Fable 5.2 26.54달러 였으며, Astra의 출력 토큰 사용량은 Fable의 약 6분의 1이었음 과학 및 지식 업무 에서 강세를 보임. Terminal-Bench-Science 0.1에서 83%로 선두를 차…",
+    "published": "2026-12-12T10:32+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유",
+    "summary": "AI 네이티브 기업이 채용할 만한 사람 중에는 5년 전이라면 대부분의 면접에서 떨어졌을 사람 도 있음 엉뚱한 아이디어를 한꺼번에 벌이고, 끝내지 못한 프로젝트도 수두룩한 사람 AI 덕분에 엔지니어와 연구자는 예전보다 훨씬 많은 아이디어와 실험, 제품을 동시에 탐색 할 수 있게 됨 에이전트가 작업의 90%를 맡아도 실험마다 사람이 내려야 할 작은 결정 은 남음 수십 개의 실험이 동시에 돌아가면 그 작은 결정도 쌓이기 때문에, 오히려 예전보다 스트레스가 커졌다는 엔지니어와 연구자도 있음 이런 환경에서 강점을 발휘하는 사람이 …",
+    "published": "2026-12-12T10:20+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+    "summary": "모바일 앱, 웹앱, 웹사이트 에서 AI 티가 나는 디자인과 실제 사용을 방해하는 문제를 찾아 고치는 스킬 Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot 지원 실행 중인 앱을 열 수 있으면 화면과 동작을 먼저 확인하고, 코드에서 발견한 문제는 파일과 줄 번호를 표시 앱이 이미 쓰고 있는 디자인 기준을 유지 하며 수정. Android의 Material 3, iPhone의 HIG, 도구 앱의 흑백 스타일, 읽기 중심 화면의 세리프 서체 등 주로 손보는 부분 조작을 막는…",
+    "published": "2026-12-12T09:30+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "보여주기식 정형 검증",
+    "summary": "AI가 명세 작성과 증명을 도와주면서 정형 검증을 시도하기 쉬워졌지만, 무엇을 어떤 조건에서 증명했는지 설명할 수 없다면 ‘검증했다’는 말은 큰 의미가 없음 정형 기법은 코드가 명세나 특정 속성을 만족하는지 만 확인할 수 있으므로, 무엇을 증명했고 어떤 환경 가정이 필요한지 알아야 함 AI가 작성한 명세를 읽지 못하거나 코드와의 일치 여부를 확인하지 못한다면, AI의 증명 성공 보고 만으로 코드의 올바름을 믿어서는 안 됨 TLA+나 Lean은 검증할 문제에 맞춰 골라야 함. 함수 하나의 단위 테스트를 Lean으로 옮겨 통과시켰다 …",
+    "published": "2026-12-12T09:02+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "Pi용 유료 모델 게이트웨이 Radius 정식 출시",
+    "summary": "Earendil이 오픈소스 코딩 에이전트 Pi에서 여러 공급자의 언어, 이미지, 의사결정 모델을 쓸 수 있는 Radius Inference 를 정식 출시함. Radius를 추론 공급자로 선택해 이용할 수 있으며, 기존에 쓰던 공급자도 계속 지원함 Pi 네이티브 추론 계층 을 통해 Pi 인터페이스에서 가상 모델, 라우팅 규칙, 사용 분석, 예산을 직접 설정할 수 있음 월 15~195달러 멤버십 을 추가함. 월 15달러를 내면 3달러가 더해져 매월 18달러어치 를 쓸 수 있고, 사용액을 다 쓰면 종량제로 충전 가능 조직별 예산과 가상…",
+    "published": "2026-12-12T06:42+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "암호학 연구자들, Anthropic과 OpenAI에 최신 AI 모델 접근권 요구",
+    "summary": "암호학 연구자들이 공개 성명을 내고, 악용 방지 조치의 범위를 좁혀 정당한 보안 연구에 최신 AI 모델을 쓸 수 있게 해달라 고 Anthropic과 OpenAI에 요청함 두 회사는 미공개 모델을 시험하다 인터넷을 보호하는 일부 암호 기술의 약점 을 각각 발견했으며, 널리 쓰이는 암호를 깨는 새로운 방법의 개발에 모델이 쓰이지 않도록 제한을 강화한다고 밝힘 취약점 탐색 은 안전한 암호 기술을 설계하고 이를 사용하는 시스템을 보호하는 데 필수적이며, 현재의 제한은 이 작업을 방해함 공격자는 다른 모델로 같은 취약점을 찾을 수 있으므로…",
+    "published": "2026-12-12T05:31+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38825&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-12",
+    "title": "Claude가 내 Kindle 책의 DRM을 제거하려는 줄 알고 작업을 중단했다",
+    "summary": "Josh Centers는 Claude가 자신이 가진 Kindle 책의 복제 방지 기능(DRM)을 제거하려 한다고 판단해 작업을 중단했다 고 전함 Centers에 따르면 Claude는 그 과정에서 별도로 허락을 묻지 않고 다운로드 폴더를 확인 했음 공개된 내용만으로는 처음에 어떤 요청을 했는지, 어떤 파일 접근 권한이 설정됐는지 확인하기 어려움 …",
+    "published": "2026-12-12T04:42+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
   }
 }
