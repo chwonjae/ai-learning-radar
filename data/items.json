@@ -2945,5 +2945,82 @@
     "topics": [
       "모델 출시·성능"
     ]
+  },
+  "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-13",
+    "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+    "summary": "프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청 을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦 사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의 변경 으로 필요한 정보가 보이도록 UI를 개선함 릴리스 관리 화면에서는 카드 목록에서 찾기 어려웠던 진행이 막힌 릴리스와 담당자 를 한눈에 확인할 수 있도록 개선함 기존 화면 수정뿐 아니라 초대장을 보내기 전에 상대방의 편집 권한을 확인할 수 있도록 하는 등 UI 초안 설계 에도 활용함 별도 설치 없이 사용할 수 있는 화면 검토 …",
+    "published": "2026-12-13T15:32+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-13",
+    "title": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+    "summary": "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다. 평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점, 사람들의 이야기를 보고 싶지만 인스타나 유튜브 같은 플랫폼에 피로를 느꼈던 점에서 이 서비스를 만들게 되었습니다. 사람들이 생각을 공유할 때 부가적으로 생기는 비효율적인 요소가 최소화되기를 바라며 만들었습니다.",
+    "published": "2026-12-13T13:55+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=38881&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38881&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-13",
+    "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
+    "summary": "Postgres에서 필요한 데이터만 복제해 DuckDB의 컬럼형 저장소 에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함 월별 매출처럼 많은 행을 집계할 때 쿼리에 필요한 열만 읽어 처리 속도를 높임 기존 Postgres 드라이버와 SQL을 그대로 사용 해 Metabase, Grafana 같은 BI 도구를 연결할 수 있음. 지원하지 않는 쿼리는 오류와 함께 대안을 안내함 테이블마다 수동 갱신, 주기적 조회, 논리 복제 중 선택 가능. 주기적 조회는 매번 테이블 전체를 읽고, 논리 복제는 변경분을 반영 프로젝트 벤치마크 에…",
+    "published": "2026-12-13T09:30+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-13",
+    "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
+    "summary": "AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 2025년 12월 이후 3배 로 늘었으며, 단기간에 완화될 조짐이 없음 자체 서버 약 2,500대를 운영하는 재단의 연간 하드웨어 구매 비용은 기존 400만~500만 달러에서 이번 회계연도 1,300만 달러 로 늘어남 AI 봇과 스크래퍼 트래픽 이 급증하면 직원이 직접 대응해야 하는 경우가 많고, 서비스 안정성을 유지하려면 여분의 서버 용량도 확보해야 함 자원봉사자와 신규 독자를 위한 기능을 개발하고 커뮤니티 개발자에게 자체 호스팅…",
+    "published": "2026-12-13T09:09+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=38878&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38878&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-13",
+    "title": "알츠하이머병 논문에서 재사용된 이미지를 발견했다",
+    "summary": "알츠하이머병 분야의 피인용 상위 200개 연구 그룹 중 17곳 에서 논문 간 이미지 재사용을 발견했으며, 이 중 9곳은 같은 이미지에 서로 다른 실험 조건을 표기함 공개 논문 약 14,700편의 그림 86,000개 를 데스크톱 한 대의 GPU로 며칠간 대조했으며, AI 토큰 비용은 100달러 미만이었음 환자의 뇌 조직을 배양 세포로, 무처리 대조군을 약물 처리군으로 표기하거나 서로 다른 약물 실험에 동일한 그래프 를 사용한 사례도 발견됨 이미지 중복만으로 고의적인 연구 부정이나 논문 결론의 오류를 단정할 수는 없으며 , 실제 원인을…",
+    "published": "2026-12-13T08:44+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-13",
+    "title": "TensorFlow 2.22 출시 - 향후 개발은 버그 수정과 의존성 업데이트에만 집중",
+    "summary": "Google이 TensorFlow 2.22 를 출시하며, 향후 개발 자원을 치명적인 버그 수정과 의존성 업데이트에만 집중한다는 방침을 재확인 이번 버전에서는 Python 3.14를 공식 지원 하고, NVIDIA CUDA 13.0을 지원하는 별도 패키지 tensorflow-cuda13 을 추가 보안 취약점과 치명적인 버그에 신속히 대응하고, 새로운 Python 버전 지원 등을 위해 필요에 따라 마이너 및 패치 버전을 출시할 예정 기존 프로덕션 환경에는 안정적인 지원을 이어가되, 새로운 생성형 AI 프로젝트에는 Keras 3, JAX,…",
+    "published": "2026-12-13T06:50+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=38872&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38872&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-13",
+    "title": "TableTop-Beamer: 테이블톱 보드게임의 분위기를 더하는 프로젝션 매핑",
+    "summary": "TableTop-Beamer 는 천장에 설치한 단초점 프로젝터로 보드 위에 경보, 불꽃, 침입자, 우주 배경 등을 투사하고, 휴대폰에서 방별로 효과를 실시간 제어하는 프로젝트임 브라우저 기반 제어 화면과 출력 화면 이 서버를 통해 동기화되며, 다각형으로 지정한 방과 여러 방을 묶은 클러스터에 애니메이션과 소리를 적용할 수 있음 보드 카메라 로 투사 위치를 자동 보정하고, Nemesis와 Nemesis: Lockdown에서는 말과 토큰, 전력 상태, 시간 트랙 등을 인식해 실제 게임 상태에 따라 효과를 실행함 선택 기능인 AI Xen…",
+    "published": "2026-12-13T06:44+09:00",
+    "topics": []
   }
 }
