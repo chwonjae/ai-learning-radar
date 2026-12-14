@@ -3022,5 +3022,258 @@
     "summary": "TableTop-Beamer 는 천장에 설치한 단초점 프로젝터로 보드 위에 경보, 불꽃, 침입자, 우주 배경 등을 투사하고, 휴대폰에서 방별로 효과를 실시간 제어하는 프로젝트임 브라우저 기반 제어 화면과 출력 화면 이 서버를 통해 동기화되며, 다각형으로 지정한 방과 여러 방을 묶은 클러스터에 애니메이션과 소리를 적용할 수 있음 보드 카메라 로 투사 위치를 자동 보정하고, Nemesis와 Nemesis: Lockdown에서는 말과 토큰, 전력 상태, 시간 트랙 등을 인식해 실제 게임 상태에 따라 효과를 실행함 선택 기능인 AI Xen…",
     "published": "2026-12-13T06:44+09:00",
     "topics": []
+  },
+  "https://simonwillison.net/2026/Dec/13/shot-scraper-video/": {
+    "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-14",
+    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a seq…",
+    "published": "2026-12-14T08:45+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": {
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-14",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2…",
+    "published": "2026-12-14T07:16+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+    "summary": "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아 둔 개인정보 지킴이 플러그인이 그 파일을 실행하는 명령을 막은 것이었습니다. 실패를 알리는 메일 스크립트에도 같은 주소가 있어서 실패 메일도 못 보냈습니다. 주소를 공용 주소로 바꿔 10곳을 고친 뒤에야 배포가 다시 돌았습니다. 저희는 사람 한 명이 결재만 하고, 기획·코드·배포·스토어 제출은 Claude Code 서브에이전트 26개가 나…",
+    "published": "2026-12-14T16:02+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://news.hada.io/topic?id=38973&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
+    "summary": "Free Law Project가 변호사 없는 소송 당사자의 사건 파악부터 서류 준비, 기한 관리까지 돕는 Litigant Portal 을 미국 4개 주의 법원과 함께 개발하고 있음 미국 주 법원의 민사사건 중 적어도 한쪽 당사자에게 변호사가 없는 사건이 75%를 넘으며 , 기한을 놓치거나 잘못된 양식을 쓰면 재판 결과가 달라질 수 있음 각 포털은 담당 법원의 이름을 내걸고 법원 소속 전문가 가 직접 제공하고 검토한 정보를 바탕으로 소송 절차를 안내함 사용자는 단계별 안내를 직접 따라가거나 AI 도우미 에 자신의 상황을 설명할 수 있…",
+    "published": "2026-12-14T15:33+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
+    "summary": "본문: 24년 차 게임 기획자가 실제로 쓰는 하네스에서 개인정보와 회사 자료만 걷어 낸 공개판을 만들어 보았습니다. 만든 계기: 게임 기획은 규칙이 전부라, 규칙 파일이 5만 자를 넘자 주입 상한(6천 자)에 잘려서, 뒤쪽 89%가 한 번도 AI에게 전달되지 않는 경우가 많았습니다. 그래서 규칙을 더 쓰는 대신 필요한 규칙만 필요한 순간에 넣는 쪽으로 바꿨습니다. 필요한 기억만 그때 넣기: 규칙 하나를 파일 하나(atom)에 둡니다. 말을 걸 때마다 프롬프트에 정규식이 맞는 atom을 점수 순으로 최대 3개 골라 먼저 건넵니다. a…",
+    "published": "2026-12-14T15:21+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+    "summary": "최상위 모델을 쓰는 코딩 에이전트라면 Superpowers 같은 스킬을 제거 하고 결과를 검증하는 스크립트만 남길 것을 권장함 실제 이슈 42건을 대상으로 한 Codex 벤치마크에서 Superpowers를 적용하자 Sol과 Terra의 해결률이 하락 했고, 세 모델 모두 실행 시간과 비용이 늘어남 세 모델 중 성능이 가장 낮은 Luna 만 이슈 해결률이 27.4%에서 34.5%로 높아짐 Hatamoto 개발 과정에서 Opus와 Sonnet이 스킬에 명시된 절차를 어겨 도구 호출이 차단된 사례가 7주간 3,787건 에 달함 반면 테스…",
+    "published": "2026-12-14T13:37+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=38969&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
+    "summary": "미국 알파세대와 Z세대는 2025년 5월부터 11월까지 6개월 사이 영화와 TV 제작에서 AI를 활용하는 11개 조사 항목 모두에서 거부감이 커짐 AI가 각본을 썼다는 사실을 알았을 때 시청 의향이 줄어든다는 응답이 늘어난다는 응답보다 13%p 더 많았음 AI 생성 음악도 청취 의향이 줄어든다는 응답과 늘어난다는 응답의 격차가 6%p에서 16%p로 확대 돼 모든 세대 중 가장 큰 변화를 보임 실제 배우를 디지털 복제본으로 대체하는 데 가장 부정적이었지만, 음향 효과와 시각 효과, 더빙 에는 여전히 긍정적인 응답이 더 많았음 저품질…",
+    "published": "2026-12-14T13:34+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=38968&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
+    "summary": "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램을 만들었습니다. 기존 OCR 라이브러리를 사용하려면 Python 환경이나 별도의 추론 서버를 구성해야 하는 경우가 많아, Rust와 GPUI를 기반으로 독립적으로 실행되는 데스크톱 앱을 개발했습니다. 주요 기능 PaddleOCR-VL 1.8 기반 문서 인식 PP-DocLayoutV4 및 PP-OCRv6 기반 레이아웃 분석과 텍스트 검출 한국어를 포함한 다국어 및 일본어 세로쓰기 인식 수식을 LaTeX로, 표를 M…",
+    "published": "2026-12-14T13:28+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+    "summary": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다. WithHuman 팀에서 개발에 참여한 MLOps Engineer pxxguin 입니다. 데모: https://wit…",
+    "published": "2026-12-14T12:04+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=38958&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
+    "summary": "Ghostty와 Rex 같은 좋은 개발 도구 는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목 이 드러남 AI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음 Ghostty 개발자가 만든 Rex 는 터미널 세션을 여러 기기에서 실시간으로 공유해 Mac과 iPhone 어디서든 같은 작업을 이어갈 수 있게 함 성공한 1인 개발자의 소프트웨어 는 쓸…",
+    "published": "2026-12-14T10:40+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+    "summary": "AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다 고 답함 AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐 AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약 으로 삼아야 함 초기 상태, 입력, 기대 결과를 표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리 하면 사람이 검토…",
+    "published": "2026-12-14T10:30+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-14",
+    "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+    "summary": "에이전트 하네스의 모든 구성 요소를 플러그인 으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음 하네스는 Codex나 Claude Code 같은 제품과 구분되는 헤드리스 런타임 으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함 지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 컨텍스트 압축 로직 도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음 설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 플러그인을 교체하고…",
+    "published": "2026-12-14T10:10+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17348": {
+    "link": "https://arxiv.org/abs/2612.17348",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+    "summary": "arXiv:2612.17348v1 Announce Type: new Abstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17349": {
+    "link": "https://arxiv.org/abs/2612.17349",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+    "summary": "arXiv:2612.17349v1 Announce Type: new Abstract: Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We eval…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17469": {
+    "link": "https://arxiv.org/abs/2612.17469",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution",
+    "summary": "arXiv:2612.17469v1 Announce Type: new Abstract: Auditing language models that answer from text far earlier in the sequence requires tracing a generated span to the earlier text it depends on, which may lie in a long prompt or in the response itself, far from the span being explained. We formulate th…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "프롬프트·활용법",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17470": {
+    "link": "https://arxiv.org/abs/2612.17470",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
+    "summary": "arXiv:2612.17470v1 Announce Type: new Abstract: The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this bu…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17471": {
+    "link": "https://arxiv.org/abs/2612.17471",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "Reasoning and learning about injected concepts in language models",
+    "summary": "arXiv:2612.17471v1 Announce Type: new Abstract: Language models can, on occasion, correctly answer questions about \"injected concepts\", i.e., steering vectors added to their activations. This capability, however, remains fragile across models and prompts, leaving open how far it generalizes. To inve…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "프롬프트·활용법",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17474": {
+    "link": "https://arxiv.org/abs/2612.17474",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "Selective Tool-Context Calibration for MCP Agents",
+    "summary": "arXiv:2612.17474v1 Announce Type: new Abstract: Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study selective tool-contex…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "프롬프트·활용법",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17476": {
+    "link": "https://arxiv.org/abs/2612.17476",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation",
+    "summary": "arXiv:2612.17476v1 Announce Type: new Abstract: Static PDF question-answering benchmarks that measure an LLM's capability to understand enterprise documents have a shelf life. Once released, they are memorized, leaked into training data, become stale, and over-fit within a release cycle. Our researc…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17477": {
+    "link": "https://arxiv.org/abs/2612.17477",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection",
+    "summary": "arXiv:2612.17477v1 Announce Type: new Abstract: AI-text detectors are increasingly studied for educational assessment. Of their two errors, one falls on the student: a false positive, where authentic work is marked as AI-generated. Detectors are judged by overall accuracy, which counts the mistakes…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.17478": {
+    "link": "https://arxiv.org/abs/2612.17478",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-14",
+    "title": "A Biomedical Text Corpora Dataset for Interpreting Clinical Vision-Language Models",
+    "summary": "arXiv:2612.17478v1 Announce Type: new Abstract: Vision-language models (VLMs) are increasingly applied in biomedical imaging. However, their opaque internal representations hinder transparency and interpretability in clinical contexts. Recent explainable AI techniques, such as TextSpan interpret VLM…",
+    "published": "2026-12-14T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
   }
 }
