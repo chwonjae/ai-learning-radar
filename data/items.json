@@ -3658,5 +3658,390 @@
       "에이전트·개발 도구",
       "연구"
     ]
+  },
+  "https://openai.com/index/the-judgement-bubble": {
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-16",
+    "title": "The judgement bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "published": "2026-12-16T03:00+09:00",
+    "topics": []
+  },
+  "https://openai.com/index/dynamic-weird-machine-programming": {
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-16",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "published": "2026-12-16T03:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-16",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "published": "2026-12-15T17:00+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-16",
+    "title": "A more helpful creative agent in Google Flow",
+    "summary": "a video showing the flow launch film",
+    "published": "2026-12-16T03:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-16",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+    "published": "2026-12-16T02:30+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-16",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "summary": "",
+    "published": "2026-12-16T03:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/diffusersjs": {
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-16",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "summary": "",
+    "published": "2026-12-15T09:00+09:00",
+    "topics": []
+  },
+  "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/": {
+    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-16",
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Data…",
+    "published": "2026-12-16T08:54+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/": {
+    "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-16",
+    "title": "datasette-agent-sandbox-sprites 0.1a0",
+    "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+    "published": "2026-12-16T07:58+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/": {
+    "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-16",
+    "title": "datasette-agent-sandbox 0.1a0",
+    "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+    "published": "2026-12-16T07:50+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39105&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "AI 공격 도구, 기술 부채에 마진콜을 걸다",
+    "summary": "AI 기반 자율 공격 도구 가 제로데이 취약점을 새로 찾기보다 조직이 오랫동안 방치한 보안 허점을 빠르게 찾아내면서 미국 기업과 정부 기관에서 데이터 유출과 서비스 장애가 잇따르고 있음 ARTEX 같은 도구는 여러 AI 에이전트가 사소한 설정 오류, 알려진 취약점, 노출된 인증 정보를 찾아 서로 연결하는 방식으로 관리자 권한까지 확보함 취약점 탐색과 악용이 자동화 되면서 자금과 인력이 부족한 공격 조직도 과거에는 불가능했던 규모로 여러 침투 작전을 동시에 수행할 수 있게 됨 Hunt Intelligence에 따르면 ARTEX 공격…",
+    "published": "2026-12-16T17:39+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39100&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39100&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임",
+    "summary": "AMDA는 Linux의 /dev/kfd 에 직접 접근 해 기존 10~25GB 규모의 ROCm 스택을 대체하며, Rust 표준 라이브러리만으로 구현한 코어 런타임의 크기는 10.04MiB 임 CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL, NVML 호환 라이브러리를 통해 기존 CUDA 바이너리를 수정하지 않고 AMD의 CDNA 및 RDNA2~4 GPU에서 실행할 수 있음 자체 llama.cpp 벤치마크에서 동일한 MI300X GPU로 Qwen2.5 모델을 실행한 결과, 기본 ROCm 대비 1.12~1.28배 의 처…",
+    "published": "2026-12-16T14:32+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다",
+    "summary": "AI 서비스가 여러 기능의 사용 한도를 통합하고 연산량에 따라 사용량을 차감 하면서, 월 구독료가 그대로여도 같은 업무를 처리하는 비용은 달라질 수 있음 OpenAI의 컴퓨터 조작 에이전트 Skydive 는 기본 제공량을 소진한 뒤 최고 속도로 사용하면 미국 App Store 크레딧 가격 기준 분당 18~20달러 가 들 수 있음 Anthropic의 무작위 대조 실험에서 Claude Max를 두 달간 무료로 이용한 연구자의 31%가 이후 유료 구독 했으며, 대조군의 구독률은 14%였음 ChatGPT, Claude, Gemini, Gr…",
+    "published": "2026-12-16T13:36+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+    "summary": "Nubank 계좌를 AI에 연결하면 대화로 계좌와 카드 정보를 조회 하고 온라인 쇼핑몰에서 Pix 결제를 요청 할 수 있게 됨 개방형 표준 MCP 를 지원하는 ChatGPT, Claude, Grok Bot 등과 연결할 수 있으며, 요금제와 플랫폼 등에 따라 이용 가능 여부가 달라짐 AI는 결제 요청만 준비하며, 사용자가 설정한 건별/일일 한도 이내라도 모든 결제를 Nubank 앱에서 직접 승인 해야 함 초기에는 온라인 쇼핑몰의 Pix 결제 만 지원하며, 개인 간 송금, 카드 결제, 대출 신청은 불가능함 브라질 내 Nubank 개인…",
+    "published": "2026-12-16T12:32+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "Show GN: 러스트로 크로미움을 변환하는 프로젝트",
+    "summary": "기존 브라우저들의 과도한 메모리 점유율과 불필요한 백그라운드 AI/추적 기능을 덜어내기 위해 만든 크로미움 포크를 공개합니다. 주요 변경점: • 메모리 & 리소스 다이어트: V8 semi-space 축소(32MB → 16MB), bfcache 페이지 제한(6 → 2), Warm spare renderer 및 온디바이스 AI 모델 비활성화 • Chromium 내장 Rust 기능 활성화: RustyJpegFeature, HttpChunkedDecoderInRust, RustBrotliInNet, PdfEnableFontations 등…",
+    "published": "2026-12-16T11:02+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
+    "summary": "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 오픈소스와 오픈웨이트 AI 보호 를 촉구하고 현재 발의된 TRACE Act에 반대함 초당적으로 발의된 TRACE Act (H.R. 11301)는 온라인 플랫폼이 지정된 외국산 AI 모델과 그 파생 모델의 업로드 및 다운로드 기록에 이용자 신원을 연결해 보관하도록 요구함 소스 코드와 익명 표현을 보호한 판례에 비춰 신원 등록 의무가 미국 수정헌법 제1조 에 위배될 소지가 있으나, AI 모델 가중치의 헌법적 지위는 아직 확정되지 않음 개방형 AI는 독립적인 연구, 저렴한 비용으로 첨…",
+    "published": "2026-12-16T10:41+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39091&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델",
+    "summary": "Google이 텍스트, 이미지, 오디오, 동영상, PDF를 직접 처리하는 의사결정 모델 Gemini Decision 2 를 출시하고 Google AI Studio와 Gemini for business에서 공개함 생성형 모델처럼 텍스트를 순차적으로 생성하지 않고, 하나의 입력에 대해 수백 개의 질문을 한 번에 평가해 선택지별 확률 점수 를 반환함 Artificial Analysis Decision Index 에서 이전 모델보다 13점 오른 79점으로 공동 1위를 기록했으며, API 전체 지연 시간은 120~170ms 로 단축됨 최대…",
+    "published": "2026-12-16T10:38+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39090&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "네이버 AI 에이전트 서비스, 버드 출시",
+    "summary": "네이버가 개발하여 오픈한 AI 에이전트, 버드 공개 대기열에 등록해두거나 초대장을 통해 회원가입 순차적으로 서비스 이용이 가능하도록 열림 이외 서비스 관련 URL https://bird.naver.com/ https://help.naver.com/service/30057/category/bookmark?lang=ko",
+    "published": "2026-12-16T10:34+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39088&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가?",
+    "summary": "AI 에이전트가 제품 개발과 데이터 이전에 드는 시간을 크게 줄이면서, 기능 선점과 플랫폼 종속 처럼 한 번 구축해 두면 오래 유지되던 경쟁 우위가 약해지고 있음 Podium은 경쟁사 ServiceTitan에서 고객을 이전하는 데 걸리는 시간을 에이전트 도입으로 3~4개월에서 평균 1개월 로 단축했으며, 대형 고객 한 곳은 3일 만에 이전을 완료함 업종 특화 AI(Vertical AI)에서 더욱 강력해진 해자는 제품을 사용할수록 축적되는 지식과 고객의 신뢰 임 AI가 수행한 업무와 실제 결과를 연결해 다음 판단을 개선하고, 여러 고…",
+    "published": "2026-12-16T10:30+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39083&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다",
+    "summary": "《Staff Engineer》의 저자이자 Imprint CTO인 Will Larson은 AI의 발전으로 개별 취약점을 모두 수정하는 것보다 특정 유형의 취약점 자체를 설계로 없애는 게 더 쉬워졌다 고 봄 AI로 공격 비용이 낮아지고 공격 대상도 확대되고 있지만, 방어자 역시 같은 기술을 활용할 수 있고 자사 시스템 전반의 코드와 인프라 구성에 접근할 수 있다는 이점이 있음 Imprint는 취약점 탐지부터 분류, 티켓 생성, 초기 수정안 작성까지 자동화하고, 매주 관련 문제들을 유형별로 묶어 숙련된 엔지니어가 근본적인 해결책을 설계…",
+    "published": "2026-12-16T09:50+09:00",
+    "topics": [
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39082&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39082&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "메이커의 시간표, 에이전트의 시간표 - AI로 코딩은 빨라졌는데 왜 더 바빠졌을까?",
+    "summary": "폴 그레이엄이 구분했던 메이커와 관리자의 시간표에 이어, 어느 AI 에이전트가 먼저 사람의 개입을 필요로 하느냐에 따라 하루가 잘게 쪼개지는 ‘에이전트의 시간표’ 가 등장함 같은 코드베이스에서 엔지니어 수백 명의 PR 수천 개를 전년과 비교한 결과, 이미 7개 이상의 PR을 열어둔 상태에서 새로 생성한 PR의 비중이 1.5%에서 30%로 급증 함 한 엔지니어가 최대 30개의 PR을 동시에 진행하기도 했으며, 개별 사례에서 PR이 가장 많은 시간을 보낸 단계는 작성자의 후속 작업을 기다리는 초안 상태 였음 병합된 PR 수와 코드 줄…",
+    "published": "2026-12-16T09:41+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39081&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39081&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "ACE Music V1 Flash - 노트북에서 최대 10분짜리 노래를 생성하는 AI 모델",
+    "summary": "개인용 컴퓨터에서 실행할 수 있도록 최적화한 음악 생성 모델로, 텍스트 설명과 가사만으로 완성된 노래를 제작 한국어를 포함한 30개 언어의 보컬과 연주곡을 지원하며 최대 10분 길이의 48kHz 스테레오 음악 생성 곡 전체가 완성될 때까지 기다릴 필요 없이 생성되는 음악을 실시간으로 청취 가능 개발팀 측정 기준 첫 소리가 나오기까지 RTX 5090에서 4.4초, M5 Max에서 10.7초 소요 멜로디와 코드를 텍스트 기반 악보 형식인 ABC 표기법으로 먼저 생성하고, 사용자가 수정한 악보에 맞춰 음악 제작 가능 기존 곡을 입력해 커…",
+    "published": "2026-12-16T09:40+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구",
+    "summary": "화면을 녹화하면서 문제를 말로 설명하면 AI 에이전트가 분석할 수 있는 형태로 자동 변환 하는 오픈소스 화면 녹화 도구 음성을 텍스트로 변환하고 마우스 클릭, 화면 강조, 그림 등을 바탕으로 주요 장면과 스크린샷 추출 녹화 링크나 파일을 Claude Code, Codex, Cursor 등에 전달해 버그 분석이나 UI 수정 요청 가능 음성 전사와 주요 장면 추출을 로컬에서 처리하며 Apple 음성 인식, Parakeet, Whisper 활용 회원가입 없이 시청할 수 있는 공유 링크와 대화 내용, 요약, 주요 장면 제공 MCP 서버 를…",
+    "published": "2026-12-16T09:30+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39078&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-16",
+    "title": "MNT Research의 AI 정책",
+    "summary": "MNT Research는 오픈소스 소프트웨어와 하드웨어 기여물에 생성형 AI나 대규모 언어 모델 (LLM)이 만든 내용을 일부라도 넣지 말 것을 요청함 무리하게 생산성을 높이기보다 커뮤니티와 함께 기술의 작동 원리를 이해하는 일 과 사람 간의 신뢰 를 더 중요하게 여김 배포하는 소프트웨어에는 이미 LLM이 생성한 코드와 주석이 들어 있지만, MNT 저장소 에서는 LLM으로 생성한 것으로 의심되는 코드를 거부함 MNT 웹사이트와 MNT Community에서는 글이나 이미지로 소통할 때 생성형 AI 사용을 금지 하며, 위반 게시물은 삭…",
+    "published": "2026-12-16T09:08+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23090": {
+    "link": "https://arxiv.org/abs/2612.23090",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-16",
+    "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+    "summary": "arXiv:2612.23090v1 Announce Type: new Abstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concentrate exploration ne…",
+    "published": "2026-12-16T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23275": {
+    "link": "https://arxiv.org/abs/2612.23275",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-16",
+    "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+    "summary": "arXiv:2612.23275v1 Announce Type: new Abstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenari…",
+    "published": "2026-12-16T14:00+09:00",
+    "topics": [
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23283": {
+    "link": "https://arxiv.org/abs/2612.23283",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-16",
+    "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+    "summary": "arXiv:2612.23283v1 Announce Type: new Abstract: Applying large language models (LLMs) to legal applications has significant social implications. While law is a domain that could significantly benefit from recent advances in LLMs, evaluating these systems remains an open challenge, at the core to whi…",
+    "published": "2026-12-16T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23441": {
+    "link": "https://arxiv.org/abs/2612.23441",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-16",
+    "title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+    "summary": "arXiv:2612.23441v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to keep its reasoning short, even though longer reasoning…",
+    "published": "2026-12-16T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23488": {
+    "link": "https://arxiv.org/abs/2612.23488",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-16",
+    "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+    "summary": "arXiv:2612.23488v1 Announce Type: new Abstract: Embedding-based retrieval of scientific documents powers literature search, recommendation, and reviewer matching. SPECTER2, released in 2023, is still one of the most popular models for these tasks, although embedding models built on large language mo…",
+    "published": "2026-12-16T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23508": {
+    "link": "https://arxiv.org/abs/2612.23508",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-16",
+    "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+    "summary": "arXiv:2612.23508v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsis…",
+    "published": "2026-12-16T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23581": {
+    "link": "https://arxiv.org/abs/2612.23581",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-16",
+    "title": "Detecting errors in intent-and-slot extraction by small local language models with single-pass token scores",
+    "summary": "arXiv:2612.23581v1 Announce Type: new Abstract: Small local language models can produce valid-looking records that disagree with benchmark annotations. Signals available at inference were compared for selecting such records for review. First, Qwen2.5-3B, Gemma 3 4B and Qwen2.5-7B extracted intents a…",
+    "published": "2026-12-16T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.23642": {
+    "link": "https://arxiv.org/abs/2612.23642",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-16",
+    "title": "RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation",
+    "summary": "arXiv:2612.23642v1 Announce Type: new Abstract: Large language models generate fluent long-form answers, but these answers often contain factual errors. Most factuality evaluators decompose a response into atomic claims and verify each claim independently against retrieved evidence. This approach de…",
+    "published": "2026-12-16T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
   }
 }
