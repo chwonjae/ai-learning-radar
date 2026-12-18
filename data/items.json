@@ -4277,5 +4277,350 @@
       "RAG·평가",
       "연구"
     ]
+  },
+  "https://openai.com/index/global-post-election-report": {
+    "link": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-18",
+    "title": "Global post-election report",
+    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "published": "2026-12-18T02:00+09:00",
+    "topics": []
+  },
+  "https://openai.com/business/customer-stories/perfectted": {
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-18",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "published": "2026-12-17T09:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
+    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-18",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "summary": "EmbeddingGemma for Biomedicine",
+    "published": "2026-12-18T02:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가"
+    ]
+  },
+  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": {
+    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-18",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "published": "2026-12-18T02:00+09:00",
+    "topics": []
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-18",
+    "title": "What artists taught us about creative tools in 2026",
+    "summary": "Scrolling collage of various artistic works",
+    "published": "2026-12-17T23:00+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-18",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "summary": "",
+    "published": "2026-12-18T07:51+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://huggingface.co/blog/allenai/molmo3-vllm": {
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-18",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "summary": "",
+    "published": "2026-12-18T04:24+09:00",
+    "topics": []
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-18",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "summary": "",
+    "published": "2026-12-18T02:52+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-18",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "summary": "",
+    "published": "2026-12-17T09:00+09:00",
+    "topics": [
+      "RAG·평가"
+    ]
+  },
+  "https://huggingface.co/blog/smolswarm": {
+    "link": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-18",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "summary": "",
+    "published": "2026-12-17T09:00+09:00",
+    "topics": []
+  },
+  "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/": {
+    "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-18",
+    "title": "datasette-enrichments-re2 0.2a0",
+    "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library w…",
+    "published": "2026-12-17T10:02+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39199&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39199&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-18",
+    "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
+    "summary": "HubSpot에서 10년간 유료 광고를 맡았던 렉스 겔브는 목표 고객을 정하고 그 고객들이 제품을 계속 쓰는지 확인한 뒤 광고를 시험해 보라고 권함 제품 시장 적합성(PMF)을 찾기 전에도 제품 사용 방식을 관찰하고 인터뷰할 사람을 빠르게 모으려는 목적이라면 광고비를 사용자 조사 비용 으로 쓸 수 있음 시리즈 A 기업에는 월 1만~5만 달러로 최소 두 달간 테스트할 것을 권하되, 실패해도 감당할 수 있는 범위에서 영업 주기와 자금 사정에 맞춰 조정함 B2B SaaS와 AI 기업이라면 구매 의도가 검색어에 드러나는 Google 검색…",
+    "published": "2026-12-18T10:10+09:00",
+    "topics": [
+      "기업 도입·AX",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-18",
+    "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+    "summary": "과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측 하는 시계열 파운데이션 모델 이번 버전에서는 과거 데이터만으로는 알 수 없는 미래의 사건이나 예정된 변화를 자연어로 설명해 예측에 반영 가능 예를 들어 “다른 리전으로 우회했던 트래픽이 1월 31일 정오부터 3시간에 걸쳐 복귀할 예정”이라고 알려주고 서버 CPU 수요를 예측 LLM이 자연어 설명을 Chronos-3가 이해할 수 있는 조건으로 변환한 뒤 예측을 수행 단일 시계열, 여러 변수 간의 관계를 고려하는 다변 …",
+    "published": "2026-12-18T09:40+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=39194&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39194&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-18",
+    "title": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
+    "summary": "1Password 브라우저 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점을 발견 보관함의 잠금이 풀려 있으면 웹페이지가 추천 메뉴의 높이 변화 를 통해 이름과 이메일 주소, 카드 번호의 앞 4자리와 뒤 4자리를 추론할 수 있었음 연구진이 테스트용 보관함에서 카드 3장의 번호 일부와 이메일 주소 하나를 알아내는 데 30초도 걸리지 않았음 1Password는 카드 번호와 이름이 노출되는 문제를 수정했지만, 연구진이 재검증한 8.12.50.20 에서도 기본 설정에서는 이메…",
+    "published": "2026-12-18T08:32+09:00",
+    "topics": [
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-18",
+    "title": "엡스타인 파일 속 파쇄 문서 복원하기",
+    "summary": "FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra 로 재조립해 전체 종이 조각의 89.7% 를 배치함 FBI는 앞서 Matchmaker 소프트웨어로 복원을 시도했으나, 전체 조각 중 배치한 비율은 24.7% 였음 Astra로 스캔본에서 개별 조각을 분리하고 앞뒷면의 짝을 찾은 뒤, 여러 에이전트 에 복원 작업을 분담함 직원 명단에서 직함이 같은 두 조각의 배치 오류를 뒷면 대조 로 찾아내 앞뒷면 정렬 오차를 436픽셀에서 약 3픽셀 로 줄임 복원 결과는 182개 패널 로 공개했으며…",
+    "published": "2026-12-18T07:35+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-18",
+    "title": "Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장",
+    "summary": "Mistral이 NVIDIA와 공동 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash 를 프리뷰로 공개함 두 모델 모두 100만 토큰 컨텍스트 와 한국어를 포함한 49개 언어를 지원하며, 텍스트와 이미지를 입력받고 도구를 호출할 수 있음 Nano 는 전체 파라미터 952억 개 중 토큰당 67억 개를 활성화하며, NVIDIA H100이나 H200 한 장에서 실행 가능 Flash 는 전체 4,221억 개 중 241억 개를 활성화하며, Mistral이 자사 PR 200건으로 만든 코딩 과제의 77% 를 해결함. Mistra…",
+    "published": "2026-12-18T05:32+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-18",
+    "title": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
+    "summary": "Anthropic이 자사 과학자들과 Claude가 함께 세운 생물학 가설 270건 을 Claude Conjectures 에 공개함 두 달간 수천 개의 Claude 에이전트가 공개 유전체·단백질 구조 데이터를 탐색하고 서로의 분석을 검토한 뒤, 과학자들이 실험할 가치가 있는 가설을 선별함 상어의 뛰어난 후각을 설명할 새로운 수용체가 있는지, 유전 암호를 통상적인 염기 3개 대신 8개씩 읽는 사례 가 있는지 등을 다룸 Anthropic은 자체 실험에서 가설 4건을 뒷받침하는 예비 증거 를 얻었으며, 공개한 가설 중에는 틀리거나 이미 알…",
+    "published": "2026-12-18T04:41+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-18",
+    "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+    "summary": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체 를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨 주차장 차단기를 열어주는 AI 음성 에이전트 가 멈추면서 새벽 1시 57분부터 오전 8시 12분까지 운전자들의 전화에 응답하지 못함 평소 실제 통화 일부를 처리하던 Azure 로 모든 전화를 전환하고, Firestore 에뮬레이터를 운영 환경에 투입해 정지 사실을 확인한 지 72분 만에 전화 서비스를 복구함 Firestore 시점 복구 기능도 프로…",
+    "published": "2026-12-18T04:38+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-18",
+    "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+    "summary": "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정 이 갑자기 비활성화돼 해결 방법을 찾고 있음 SMS 인증 이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함 Google One에 전화로 문의하고 BBB에 민원 도 제기했지만, 계정 복구 도구를 사용하라는 똑같은 답변만 받음 OAuth 로 로그인하던 여러 서비스에 접근할 수 없어 고가의 구독을 해지하지 못한 채 계속 요금이 청구되고 있음 Google이 이런 사태를 막기 위해 어떤 조치를 취하고 있는지, 왜 Gemini 구독 계정 과 이런 문제가 연관…",
+    "published": "2026-12-18T01:37+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25259": {
+    "link": "https://arxiv.org/abs/2612.25259",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+    "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: shortlisted pairs chosen by the r…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25438": {
+    "link": "https://arxiv.org/abs/2612.25438",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+    "summary": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from changing performance within classes. We study this distinction…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "프롬프트·활용법",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25450": {
+    "link": "https://arxiv.org/abs/2612.25450",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+    "summary": "arXiv:2612.25450v1 Announce Type: new Abstract: Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale? We created a benchmark (CE-Agree) consisting of sentences with doubl…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25461": {
+    "link": "https://arxiv.org/abs/2612.25461",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+    "summary": "arXiv:2612.25461v1 Announce Type: new Abstract: Hybrid reasoning models leave it to the user whether to think, and once thinking, they often think far longer than a problem requires. Existing methods learn the choice by reinforcement learning against a verifier of final answers, which scores only co…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25477": {
+    "link": "https://arxiv.org/abs/2612.25477",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+    "summary": "arXiv:2612.25477v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like Bangla. To address this gap, we i…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25566": {
+    "link": "https://arxiv.org/abs/2612.25566",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+    "summary": "arXiv:2612.25566v1 Announce Type: new Abstract: We describe the Chana (PUCP) submissions to the Puno Quechua ASR shared task at SIMBig 2026. A LoRA-adapted 7B LLM-ASR teacher (yachachiq), trained on gold transcripts, labels extra audio and distils token-level knowledge into a 300M-encoder LLM-ASR st…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25662": {
+    "link": "https://arxiv.org/abs/2612.25662",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "AINewsFacets: A Dataset of Multi-Faceted News Framing Analysis on AI Narratives",
+    "summary": "arXiv:2612.25662v1 Announce Type: new Abstract: The recent ubiquity of AI has ushered in an era of both technological advancement and vast uncertainties. Public opinion is rapidly forming as these systems become integrated into daily life. Understanding how a topic is being discussed in the media ca…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25673": {
+    "link": "https://arxiv.org/abs/2612.25673",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+    "summary": "arXiv:2612.25673v1 Announce Type: new Abstract: Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a nurse\", said by two people, is two facts about two women. We ask whether me…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25687": {
+    "link": "https://arxiv.org/abs/2612.25687",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers",
+    "summary": "arXiv:2612.25687v1 Announce Type: new Abstract: Linear-attention language models compress their input into a fixed-size state and while processing tokens must decide what information to retain. Such compressed attention models are particularly attractive for long form generation as in agentic worklo…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25716": {
+    "link": "https://arxiv.org/abs/2612.25716",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+    "summary": "arXiv:2612.25716v1 Announce Type: new Abstract: Agents built on small open LLMs fail on long-horizon interactive tasks, and self-evolving agents try to learn from these failures by verbalized self-diagnosis, which small models do poorly. We present PinPatch, in which executable procedures induced fr…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.25729": {
+    "link": "https://arxiv.org/abs/2612.25729",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-18",
+    "title": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+    "summary": "arXiv:2612.25729v1 Announce Type: new Abstract: We introduce TR-FinReg, a retrieval benchmark for Turkish financial legislation. TR-FinReg contains 1305 generated questions and 5795 articles from 173 legal instruments. We compare ten embedding models and BM25 to test whether rankings on a general Tu…",
+    "published": "2026-12-17T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
   }
 }
