@@ -4622,5 +4622,378 @@
       "RAG·평가",
       "연구"
     ]
+  },
+  "https://openai.com/index/human-oversight-of-ai-research": {
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-19",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "published": "2026-12-18T20:30+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://openai.com/index/how-we-built-intelligent-ui": {
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-19",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "published": "2026-12-18T17:00+09:00",
+    "topics": []
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2": {
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-19",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "published": "2026-12-18T17:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-19",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "published": "2026-12-18T09:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://openai.com/business/customer-stories/qodo": {
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-19",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "published": "2026-12-18T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://openai.com/index/market-beyond-your-means": {
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-19",
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "published": "2026-12-18T09:00+09:00",
+    "topics": [
+      "기업 도입·AX",
+      "연구"
+    ]
+  },
+  "https://openai.com/index/faster-inference-with-etched": {
+    "link": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-19",
+    "title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "published": "2026-12-18T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
+    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-19",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+    "published": "2026-12-19T01:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-19",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "summary": "",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "프롬프트·활용법"
+    ]
+  },
+  "https://huggingface.co/blog/qwen4-harness-adapters": {
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face 블로그",
+    "first_seen": "2026-12-19",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "published": "2026-12-18T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": {
+    "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-19",
+    "title": "llm-openai-via-codex 0.1a1",
+    "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+    "published": "2026-12-18T16:10+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39264&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39264&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "1983년산 터미널이 드러낸 systemd의 시스템 정보 노출 문제",
+    "summary": "1983년산 ADDS Viewpoint/3A+ 터미널로 Debian을 부팅하자 알 수 없는 문자열이 쏟아지고, 로그인한 뒤에는 Bash 프롬프트까지 뒤엉킴 원인은 systemd가 설치한 Bash 스크립트 로, 프롬프트를 표시하거나 명령을 실행할 때 시스템 식별자와 현재 작업 디렉터리 등을 터미널에 전달함 명령의 시작과 끝, 실행 환경을 알리는 OSC 3008 제어 코드를 이 터미널이 해석하거나 무시하지 못해 내용이 화면에 그대로 찍힘 같은 정보가 터미널 세션 로그에도 남을 수 있으며, 출력한 프로그램을 인증하지 않아 터미널이 표시하…",
+    "published": "2026-12-19T09:08+09:00",
+    "topics": [
+      "프롬프트·활용법"
+    ]
+  },
+  "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+    "summary": "Google DeepMind의 AlphaProof Code 가 Signal 프로토콜의 참조 구현체인 libsignal을 수정 없이 컴파일한 기계어가 주요 정확성 및 보안 요구사항을 만족함을 증명함 검증 범위에는 순방향 비밀성과 침해 후 보안 , 메시지의 기밀성과 진위성이 포함되며, 미래의 양자 공격자로부터도 기록된 대화의 비밀이 보호됨을 증명함 사람이 명세를 검토하고 승인한 뒤 자율 AI 에이전트들이 작성한 약 400만 줄의 증명 을 Lean 커널 이 검사함 검증 대상은 AArch64 Linux용 실행 파일이며, 실제 보안 보장은…",
+    "published": "2026-12-19T08:33+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
+    "summary": "2026년 1월 기준 가장 많이 연구된 수학 난제 100개 중 41개에 증명 공개일이 기록됐으며, 이 중 40개에 AI가 관여함 리만 가설 , 지수 시간 가설, abc 추측, 나비에-스토크스 방정식의 정칙성 등도 해결 목록에 올라 있으며, P 대 NP 문제 는 여전히 미해결 상태임 순위는 zbMATH 데이터베이스에서 1996~2025년 논문의 제목이나 초록에 각 문제가 등장한 횟수를 집계하고, 최근 논문에 더 높은 가중치를 부여해 산정함 증명이나 반증 등 해결 결과를 공개한 시점 을 기준으로 집계하며, 발표만 하고 증명을 공개하지…",
+    "published": "2026-12-19T07:40+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "JPEG 라이브러리 libjpeg-turbo의 미래",
+    "summary": "AI로 버그 보고가 최소 10배 늘어나면서 유지보수 비용을 감당할 수 없게 된 libjpeg-turbo가 최소 2028년까지 신규 기능 개발을 동결 함 버그 발견과 보고는 빨라졌지만 검증에는 여전히 같거나 더 많은 인력이 필요해, 유지보수 담당자가 최근 6개월간 300시간의 무급 노동 을 부담함 기업들이 업스트림 기능 개발을 의뢰하는 대신 자체 용도에 맞는 AI 생성 포크 를 유지하는 쪽으로 돌아서면서 유료 개발 수입도 위협받고 있음 AI로 버그 검토를 자동화하자는 제안도 나왔으나, 구독료와 학습 비용을 댈 예산이 없고 수백 명의…",
+    "published": "2026-12-19T06:48+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39256&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39256&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+    "summary": "meet.hn 이 다시 주목받으면서 제작자가 HN 자체에 /meet 페이지를 추가하는 방안을 다시 논의하길 원함 2024년 9월에 dang 에게 문의했을 당시 장기적으로는 이 아이디어에 열려 있다는 답변을 받음 AI 붐 으로 아이디어가 그 어느 때보다 중요해졌고, 좋은 아이디어를 찾으려면 다른 사람과 교류하며 받는 자극이 핵심이라고 봄 새롭고 흥미로운 사람들을 만나는 것도 그 과정의 일부이며, HN에 /meet 이 없다는 이유만으로 세상이 많은 기회를 놓치고 있다고 생각함 Zapier 공동 창업자들은 meet.hn과 비슷한 웹사이트…",
+    "published": "2026-12-19T04:45+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "OpenAI, 실시간 영상을 보면서 동시에 듣고 말하는 GPT-Live-1.2 공개",
+    "summary": "OpenAI가 사용자의 말을 듣고 답하는 동안에도 카메라 영상이나 공유한 휴대폰 화면 을 계속 볼 수 있는 음성 모델 GPT-Live-1.2 를 공개함 가구를 조립할 때 다음 단계를 안내하거나 요가 자세가 흐트러지는 순간에 먼저 알려 주는 등 화면 변화에 맞춰 피드백 을 줄 수 있음 ChatGPT의 Plus, Pro, Business, Enterprise 사용자는 iOS와 Android에서 실시간 영상과 화면 공유를 쓸 수 있으며, Free와 Go의 기본 음성 모델은 GPT-Live-1.2 Quip 임 개발자는 OpenAI API에…",
+    "published": "2026-12-19T03:50+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39252&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39252&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "Anna’s Archive 폐쇄의 아이러니",
+    "summary": "Anna’s Archive 운영진의 서버 접근이 차단되면서 사이트가 문을 닫음. 법 집행 조치로 추정되지만 누가 차단했는지는 밝혀지지 않음 학술 논문을 누구나 무료로 볼 수 있게 하려던 Aaron Swartz 는 최대 징역 35년에 처할 위기에 놓였고, 재판이 시작되기 전 스스로 목숨을 끊음 Meta 는 Llama 학습을 위해 Anna’s Archive에서만 81TB가 넘는 자료를 내려받았으며, 법원은 해당 소송에서 원고 측 논거의 한계를 들어 공정 이용 을 인정함 Anthropic 은 LibGen 자료 이용과 관련해 15억 달러…",
+    "published": "2026-12-19T03:47+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39250&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "Google, 대량 작업과 병렬 에이전트 실행에 최적화한 Gemini Helium 공개",
+    "summary": "Google이 대량 작업을 빠르게 처리하고 여러 하위 에이전트가 병렬로 일하는 환경에 맞춰 설계한 AI 모델 Gemini Helium 을 공개함 Google에 따르면 기본 추론 설정에서 Gemini Hydrogen의 최고 지능 평가 점수와 동률을 기록하면서 출력 토큰을 40% 넘게 절감 함 Google 내부 코딩 테스트에서 Hydrogen 대비 medium 설정의 추정 비용은 20~30% 감소 했고, xhigh 에서는 한 차례의 코딩 작업을 최대 2배 빠르게 마침 100만 토큰 의 컨텍스트를 지원하며, Gemini API 표준 요금…",
+    "published": "2026-12-19T03:41+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39247&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39247&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "Go 1.28 릴리스 후보(RC) 공개 - 빌드 속도 약 20% 향상",
+    "summary": "2027년 2월 정식 출시가 예상되는 Go 1.28은 빌드 병렬화와 제네릭 컴파일 최적화로 빌드 속도가 약 20% 빨라지고 오브젝트 파일 크기도 평균 약 20% 줄어듦 할당 문맥에서 타입을 추론할 수 있으면 복합 리터럴의 타입을 생략 할 수 있으며, 임의의 정수를 문자열로 변환하는 기존 문법은 제한됨 표준 라이브러리에 CPU에 맞춰 하드웨어 가속을 활용하는 SIMD API 와 동시 업데이트에 최적화된 sync.Counter , 실제 프로세스 메모리 사용량을 분석하는 procmem 프로파일이 추가됨 모듈 체크섬 검증에 양자내성 서명…",
+    "published": "2026-12-19T02:50+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "Dive Makeup - Go로 만든 OpenAI Skydive 오픈소스 대안, 메모리 약 30MB",
+    "summary": "Dive Makeup 은 AI가 데스크톱 화면을 보면서 클릭할 위치를 표시하고 음성으로 사용법을 안내하는 오픈소스 앱 기본은 읽기 전용 이며, 사용자가 제어 모드를 따로 켜면 AI가 마우스와 키보드로 직접 작업할 수 있음 Go와 MyGo로 네이티브 UI를 구현해 Electron이나 WebView를 쓰지 않으며, 프로젝트 측이 밝힌 상주 메모리(RSS)는 약 30MB 임 사용자가 보유한 API 키로 실시간 대화, 화면 요소 식별, 작업 계획에 서로 다른 모델을 연결할 수 있고, 내장 연습 공간에서는 API 키 없이 화면 안내를 시험할…",
+    "published": "2026-12-19T02:47+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39245&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39245&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-19",
+    "title": "선전에서 AI와 함께 15일 만에 만든 첫 하드웨어, 공기질 측정기 Piaf",
+    "summary": "PCB 설계와 CAD가 모두 처음인 개발자가 중국 선전에서 15일 만에 공기질 측정기 Piaf 를 만든 경험담 브레드보드로 시험하는 단계를 건너뛰고 Gemini에 회로 설계와 검토를 맡겨 사흘 반 만에 기판 제작과 조립을 발주 함 AI와 대화할 때마다 회로도와 기판 배치, 구매할 부품이 서로 어긋나자 모든 에이전트가 Git으로 관리하는 같은 설계 파일 을 참조하도록 함 디스플레이 케이블과 기판 커넥터의 접점 방향이 맞지 않았지만 선전 화창베이에서 3시간 만에 23달러로 기판 5장을 모두 수리 함 조립 기판 5장과 CNC로 가공한 알…",
+    "published": "2026-12-19T02:44+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27273": {
+    "link": "https://arxiv.org/abs/2612.27273",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+    "summary": "arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically re…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27409": {
+    "link": "https://arxiv.org/abs/2612.27409",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
+    "summary": "arXiv:2612.27409v1 Announce Type: new Abstract: Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients p…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27474": {
+    "link": "https://arxiv.org/abs/2612.27474",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+    "summary": "arXiv:2612.27474v1 Announce Type: new Abstract: Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and writing the weights of neural networks. This new paradigm ope…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27532": {
+    "link": "https://arxiv.org/abs/2612.27532",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+    "summary": "arXiv:2612.27532v1 Announce Type: new Abstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context window only postpones capacity exhaustion, while compress…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27546": {
+    "link": "https://arxiv.org/abs/2612.27546",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "Mobilizing Patient Outcome Analysis by Small Language Models",
+    "summary": "arXiv:2612.27546v1 Announce Type: new Abstract: Small language models (SLMs) offer a promising foundation for privacy-preserving and resource-efficient mobile health systems, but processing lengthy clinical records can still impose substantial memory, latency, and energy costs. We develop and evalua…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27663": {
+    "link": "https://arxiv.org/abs/2612.27663",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+    "summary": "arXiv:2612.27663v1 Announce Type: new Abstract: Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speech recognition, but current models are too large and too slow with long lists for devices such as wea…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "프롬프트·활용법",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27710": {
+    "link": "https://arxiv.org/abs/2612.27710",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+    "summary": "arXiv:2612.27710v1 Announce Type: new Abstract: Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 acti…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27722": {
+    "link": "https://arxiv.org/abs/2612.27722",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "Joint Argument Identification and Causal Relation Classification for Discourse Causality Extraction",
+    "summary": "arXiv:2612.27722v1 Announce Type: new Abstract: Causality extraction from natural language text is an important task for various NLP applications, including question answering, information retrieval, and summarization. Previous methods have often relied on manually constructed linguistic and syntact…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.27812": {
+    "link": "https://arxiv.org/abs/2612.27812",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-19",
+    "title": "How Language Structure Shapes Cross-Lingual Model Merging",
+    "summary": "arXiv:2612.27812v1 Announce Type: new Abstract: Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages spanning 15 families and 15 scripts, three dense model f…",
+    "published": "2026-12-18T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
   }
 }
