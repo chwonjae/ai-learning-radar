@@ -5001,7 +5001,7 @@
     "source": "Simon Willison",
     "first_seen": "2026-12-20",
     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T…",
+    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also T…",
     "published": "2026-12-20T08:56+09:00",
     "topics": [
       "모델 출시·성능",
@@ -5141,6 +5141,103 @@
     "topics": [
       "모델 출시·성능",
       "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-21",
+    "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+    "summary": "Google이 저장소의 코드 구조와 의존성을 Spanner에 그래프로 저장해 AI 코딩 에이전트의 반복적인 파일 탐색을 줄이는 SpannerCG 를 공개함 대규모 오픈소스 저장소를 대상으로 한 Google 내부 A/B 테스트에서 기존 파일 검색 방식보다 토큰 사용량은 최대 50%, 도구 호출 횟수는 최대 65% 줄어듦 에이전트가 그래프 쿼리 로 필요한 코드 조각과 호출 경로를 조회하고, 여러 저장소에 걸쳐 코드 변경의 영향을 받는 참조와 테스트를 추적할 수 있음 MCP 를 통해 Claude Code, Google Antigravit…",
+    "published": "2026-12-21T09:37+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39384&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-21",
+    "title": "코딩 에이전트에 어디까지 맡길 수 있는지는 테스트가 결정한다",
+    "summary": "코딩 에이전트가 명령 한 줄로 자기 작업을 검증 할 수 있으면, 사람이 버그를 찾아 설명하기 전에 오류 메시지를 읽고 스스로 코드를 고칠 수 있음 핵심 기능이 그대로 작동하는지 테스트로 확인할 수 있다면 큰 변경도 한 번에 맡길 수 있음 . 검증이 어렵다면 작업을 작게 나눠 변경 내역을 검토하거나 테스트부터 작성하게 하는 편이 좋음 ‘100달러 초과’를 ‘100달러 이상’으로 오해한 에이전트는 구현과 단위 테스트를 똑같이 잘못 작성하고도 테스트를 통과할 수 있음 상품 검색부터 결제까지 사용자가 할 수 있어야 하는 일 을 엔 …",
+    "published": "2026-12-21T09:31+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-21",
+    "title": "Meta, 영상과 소리를 함께 생성하고 편집하는 AI 모델 Muse Video 2 공개",
+    "summary": "Meta가 텍스트와 참조 이미지, 영상, 오디오를 바탕으로 소리와 영상을 함께 만드는 Muse Video 2 를 공개함 기존 영상에서 카메라 움직임은 유지한 채 배경을 바꾸거나 , 거친 3D 애니메이션을 실사풍 영상으로 바꿀 수 있음 캐릭터와 제품의 외형을 참조 자료에 맞춰 유지하고, 기존 영상에 이어지는 장면을 만들거나 동작과 소리만 선택해 편집 할 수도 있음 한 번에 4~30초 길이의 720p 영상 을 생성하며, 21:9 와이드스크린부터 9:16 세로 영상까지 6가지 화면 비율 지원 Meta API 요금은 입력 영상과 출력 영상…",
+    "published": "2026-12-21T08:42+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-21",
+    "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 & regexp 가속 라이브러리",
+    "summary": "코딩 에이전트는 보통 같은 코드베이스에서 검색을 수십 번씩 반복하는데, 기존 grep이나 rg는 실행할 때마다 매번 전체 파일을 처음부터 다시 읽습니다. 충분히 최적화한 정규식 엔진 위에 가벼운 인덱스를 얹어보면 어떨까 하는 생각에서 ggrep을 만들게 되었습니다. 터미널에서는 rg 대신 쓸 수 있는 CLI( gg )로, Go 코드에서는 io/fs.FS 검색이나 표준 regexp 를 1줄로 대체하는 라이브러리( github.com/ironpark/ggrep/regexp )로 쓸 수 있습니다. Go 1.27 GOEXPERIMENT=s…",
+    "published": "2026-12-21T08:31+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-21",
+    "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
+    "summary": "Gemini의 작업 상태 알림을 통해 다른 사용자의 채팅 제목과 대화 ID 를 실시간으로 받을 수 있었으며, Google 계정이나 상대방의 사용자 ID조차 필요하지 않았음 Google의 알림 서비스 Punctual에서 Gemini의 사용자별 알림은 공개 객체 로 설정돼 있었고, 사용자 ID는 접근 권한을 확인하는 대신 이벤트를 선별하는 데만 쓰였음 작업이 진행 중일 때부터 프롬프트를 바탕으로 생성한 채팅 제목 이 노출됐지만, 전체 프롬프트나 Gemini의 답변, 과거 대화 기록까지 열람할 수는 없었음 알림에 포함된 고정된 가명 식별…",
+    "published": "2026-12-21T07:36+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-21",
+    "title": "Ask HN: AI가 소프트웨어를 만드는 시대, 경쟁 우위는 어디서 나올까요?",
+    "summary": "AI가 이미 소프트웨어 개발 전반을 능숙하게 해내고, 많은 스타트업이 하던 일까지 맡고 있다고 느낍니다 이런 변화가 계속된다면 앞으로 무엇이 경쟁 우위 가 될까요? 우리가 어떤 세상으로 들어서고 있고 그 안에서 경쟁의 규칙은 어떻게 달라질지, 현실적인 전망이 궁금합니다 Hacker News 주요 의견 매달 쓰던 SaaS를 직접 만들어 보니 행사와 케이터링 사업을 하는 참가자 는 Dubsado로 하던 고객 관리를 자사 웹사이트에 넣고, ConnectTeam 대신 자체 ERP와 연동되는 일정 및 근태 관리 도구를 만듦. 이렇게 대체한…",
+    "published": "2026-12-21T06:45+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-21",
+    "title": "3FS - 100PiB의 추론 캐시를 저장하는 DeepSeek의 분산 파일 시스템",
+    "summary": "DeepSeek이 AI 학습과 추론용으로 개발한 3FS 는 수천 개의 SSD를 RDMA 네트워크로 묶어 여러 컴퓨팅 노드가 함께 쓰는 분산 파일 시스템 실제 추론 서비스에서는 스토리지 노드 300대에 약 100PiB의 KV 캐시 를 저장해, 이전에 처리한 토큰의 키와 값 벡터를 다시 계산하는 비용을 줄임 기존에는 KV 캐시를 일반 파일로 저장했지만, vnext 브랜치에는 스토리지의 청크 API에 직접 접근하는 전용 클라이언트 와 소거 코딩이 추가됨 하루 동안 측정한 클러스터 전체 읽기 대역폭은 평균 6.3TiB/s , 최대 10.8…",
+    "published": "2026-12-21T05:45+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-21",
+    "title": "40C3 행사 일정표",
+    "summary": "40C3 가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램 이 진행됨 보안과 해킹 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸 AI와 소프트웨어 개발 분야에는 LLM을 활용한 Firefox 보안 개선, AI 에이전트 보안, 언어 모델 직접 구축, Fil-C의 C 메모리 안전성에 관한 발표가 예정돼 있음 오픈소스와 하드웨어 분야에서는 오픈 칩 제조, FPGA 기반 GPS 신호 처리…",
+    "published": "2026-12-21T04:03+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "정책·안전"
     ]
   }
 }
