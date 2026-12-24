@@ -6082,5 +6082,243 @@
       "모델 출시·성능",
       "연구"
     ]
+  },
+  "https://openai.com/index/animating-worlds": {
+    "link": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-24",
+    "title": "Animating worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "published": "2026-12-23T09:00+09:00",
+    "topics": []
+  },
+  "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI 뉴스",
+    "first_seen": "2026-12-24",
+    "title": "A Sonnet for Another Machine",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "published": "2026-12-23T09:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "정책·안전"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/23/boris-cherny/": {
+    "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-24",
+    "title": "Quoting Boris Cherny",
+    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-…",
+    "published": "2026-12-23T19:29+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39597&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39597&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-24",
+    "title": "머신러닝을 공부하는 학생들은 앞으로도 무엇을 배워야 할까?",
+    "summary": "AI 에이전트가 데이터 정제부터 모델 학습까지 맡을 수 있게 된 만큼, 머신러닝 입문 과목의 학습 목표에서 원리 이해의 비중은 유지하고, 기법 적용과 구현의 비중은 줄이며, 판단의 비중은 늘리자 는 제안 판단이란 분석 목표를 정하고, 결과가 타당한지 검증하고, 그 결과를 믿고 행동할 사람들에게 근거를 설명하고 책임지는 능력 독일 공립 고등교육기관 134곳의 에이전트 보급 전 입문 과목 설명서를 조사한 결과, 결과물 제작을 목표로 삼은 203개 과목 중 120개(59%)는 결과 평가나 해석을 학습 목표로 명시하지 않음 전체 224개…",
+    "published": "2026-12-24T10:23+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39595&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39595&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-24",
+    "title": "잠든 사이에 만든 기계들",
+    "summary": "AI에 큰 과제를 통째로 맡겼을 때 눈여겨볼 대목은 짧은 지시와 완성품 사이에서 AI가 스스로 내리는 판단 의 폭임 Claude Opus 5.6은 복잡한 기계를 만들어 달라는 주문에 가상의 황동 부품으로 작동하는 언어 모델을 만들고, 창업 연구에서는 영국 공개 기록을 골라 소유주 870만 명과 기업 1,110만 곳을 연결함 미국 806개 직업의 컴퓨터 작업 5,327개를 AI에 맡긴 실험에서 Claude가 그대로 써도 된다고 평가한 결과물은 일반 과제의 52%, 가장 어려운 과제의 11%였음 다른 회사 모델의 평가는 각각 42%와…",
+    "published": "2026-12-24T10:20+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-24",
+    "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
+    "summary": "상위 언어 모델이 할 일을 정하면 실시간 화면을 보며 커서를 움직여 클릭, 드래그, 스크롤을 수행하는 Vision-Language-Action(VLA) 모델 마우스 조작을 텍스트 형태의 도구 호출로 생성하는 과정 없이 다음 커서 위치와 마우스 동작을 직접 예측 현재 화면과 커서 주변의 확대 이미지, 최근 2초간의 마우스 조작 이력 등을 입력으로 사용 한 번의 예측을 33ms 간격의 마우스 상태 4개로 변환하며, GPU와 네트워크가 충분히 빠르면 약 133ms마다 다음 동작을 예측 GPT-6.2 Sol과 Dexter를 결합한 시스템…",
+    "published": "2026-12-24T09:40+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-24",
+    "title": "우리는 소프트웨어 특이점에 진입하고 있다",
+    "summary": "Claude Code 창시자 Boris Cherny는 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 지점 , 즉 소프트웨어 특이점(Software Singularity) 에 진입하고 있다고 진단 어셈블리어에서 고급 언어로, 다시 AI 프롬프트로 넘어갈 때마다 사람이 원하는 것을 소프트웨어로 구현하는 데 드는 마찰이 약 10분의 1씩 감소 Anthropic에서 Claude가 작성한 코드 비중은 2025년 2월 한 자릿수 초반에서 현재 거의 100%에 이르며, Boris 자신도 1년 넘게 코드를 한 줄도 직접 작성하지 않았음 An…",
+    "published": "2026-12-24T09:33+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-24",
+    "title": "Tell HN: Anthropic이 개발자를 영원히 필요로 하진 않는다",
+    "summary": "지난 한 주 동안 Anthropic이 Claude 5.6의 사전학습 연구 용도를 제한 한 데 반발해 많은 개발자가 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 하고 있음 하지만 한 가지 짚고 넘어가야 할 점은 개발자가 Anthropic의 최종 목표는 아니라는 것 임 현재 개발자가 고객의 상당 부분을 차지하지만, Dwarkesh Patel이 Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다 에서 표현했듯 이들은 재귀적 자기 개선(RSI)을 추구하면서 그 과정에서 잠시 사용자에게 서비…",
+    "published": "2026-12-24T08:42+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-24",
+    "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
+    "summary": "해커뉴스 댓글에서 AI 연구소에 대한 여론과 개별 모델 평가 를 따로 집계한 결과, 대부분의 연구소는 비판이, 대부분의 모델은 호평이 우세했음 Anthropic의 긍정 댓글 비율에서 부정 댓글 비율을 뺀 순점수는 2026년 3월 −7%p에서 12월 잠정치 −34%p로 하락해 OpenAI의 −33%p와 비슷해짐 모델 평가 댓글 22,066건을 바탕으로 89개 모델의 출시 후 첫 45일간 여론을 비교하고, 전작 대비 점수 변화와 API 가격을 함께 제공 Claude Opus 5.5는 +47%p였지만 Opus 5.6은 출시 3일째 −10…",
+    "published": "2026-12-24T07:35+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39577&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39577&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-24",
+    "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
+    "summary": "AI가 화석연료 채굴 비용을 낮추고 경제 성장과 소비를 촉진하면서 발생하는 간접 배출량 이 데이터센터 전력 소비에 따른 배출량을 넘어설 수 있음 Nature Climate Change에 실린 연구에 따르면 기후 정책이 후퇴하는 최악의 시나리오에서는 향후 15년간 전 세계 온실가스 배출량이 최대 11% 증가 할 수 있지만, 강력한 기후 정책을 시행하면 오히려 감소할 수 있음 미국 일부 데이터센터가 전력망 용량 부족으로 도입하는 저효율 자체 가스 발전기는 전력망에서 전기를 공급받을 때보다 온실가스를 최소 50% 더 배출하는 것으로 추산…",
+    "published": "2026-12-24T04:38+09:00",
+    "topics": [
+      "기업 도입·AX",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39576&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39576&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-24",
+    "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
+    "summary": "Inferrax 는 Apple Silicon에서 MoE 모델의 가중치 중 필요한 부분만 메모리에 올려 디스크 용량이 46.55 GiB인 Mistral Large 5 95B-A7B를 실행하는 추론 전용 엔진 토큰마다 각 레이어의 전문가 512개 중 10개만 활성화되는 특성을 이용해 필요한 전문가만 SSD에서 읽고 GPU 캐시 크기에 상한을 설정 M5 Max 자체 벤치마크에서 MXFP4 양자화와 19 GiB 전문가 캐시를 적용한 결과, 최대 물리 메모리 사용량은 Apple MLX 전체 로딩 시 42.6 GiB에서 23.19 GiB 로…",
+    "published": "2026-12-24T04:35+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX"
+    ]
+  },
+  "https://arxiv.org/abs/2612.35593": {
+    "link": "https://arxiv.org/abs/2612.35593",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-24",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "summary": "arXiv:2612.35593v1 Announce Type: new Abstract: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimod…",
+    "published": "2026-12-23T14:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.35696": {
+    "link": "https://arxiv.org/abs/2612.35696",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-24",
+    "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+    "summary": "arXiv:2612.35696v1 Announce Type: new Abstract: Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill the user request, especially when a tool looks relevant but ca…",
+    "published": "2026-12-23T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.35721": {
+    "link": "https://arxiv.org/abs/2612.35721",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-24",
+    "title": "Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior",
+    "summary": "arXiv:2612.35721v1 Announce Type: new Abstract: Language models refuse harmful requests less often in lower-resource languages, but a refusal rate hides what the model does instead. We pose the same 404 harmful requests in English and Hindi to Qwen3-8B and Llama-3.1-8B-Instruct and grade each reply…",
+    "published": "2026-12-23T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.35723": {
+    "link": "https://arxiv.org/abs/2612.35723",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-24",
+    "title": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
+    "summary": "arXiv:2612.35723v1 Announce Type: new Abstract: Evaluating patient-safety incident reports requires clinical reviewers to search electronic health records that often contain hundreds, and occasionally thousands, of free-text notes. While our earlier concept-search system relied on manually engineere…",
+    "published": "2026-12-23T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "프롬프트·활용법",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.35764": {
+    "link": "https://arxiv.org/abs/2612.35764",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-24",
+    "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors",
+    "summary": "arXiv:2612.35764v1 Announce Type: new Abstract: Products that deploy conversational AI for or around minors face a maintenance gap: youth language, trends, and probing behavior can shift quickly, while retraining, blocklists, and hand-tuned guardrails update over weeks to months. We present a human-…",
+    "published": "2026-12-23T14:00+09:00",
+    "topics": [
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.35787": {
+    "link": "https://arxiv.org/abs/2612.35787",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-24",
+    "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
+    "summary": "arXiv:2612.35787v1 Announce Type: new Abstract: Language models that carry out long tasks condition on their own earlier answers, mistakes included. When does a model repeat such a mistake? We insert errors into chat histories whose system prompt determines every correct answer, and measure the exac…",
+    "published": "2026-12-23T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "프롬프트·활용법",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.35831": {
+    "link": "https://arxiv.org/abs/2612.35831",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-24",
+    "title": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency",
+    "summary": "arXiv:2612.35831v1 Announce Type: new Abstract: Across physics and chess experiments, the expertise literature shows that what differentiates experts from novices is not more search but less: experts take the necessary steps while novices employ a more circuitous trial-and-error approach. We ask how…",
+    "published": "2026-12-23T14:00+09:00",
+    "topics": [
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.35918": {
+    "link": "https://arxiv.org/abs/2612.35918",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-24",
+    "title": "Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers",
+    "summary": "arXiv:2612.35918v1 Announce Type: new Abstract: Confidence scores for LLM classifiers usually come from the answering model itself. We ask when an independent second model adds information that self-assessment cannot. Across seven models and six development benchmarks, the answer depends on how clos…",
+    "published": "2026-12-23T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
   }
 }
