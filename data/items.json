@@ -6320,5 +6320,252 @@
       "모델 출시·성능",
       "연구"
     ]
+  },
+  "https://news.hada.io/topic?id=39659&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39659&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "랭글랜즈 랩 - AI 시대의 수학 박사 교육 실험",
+    "summary": "Kevin Buzzard는 AI로 새 정리를 증명하기가 쉬워진 만큼, 랭글랜즈 랩에서 서로 가르치며 공동 연구하는 방식으로 수학자를 양성 할 계획 임페리얼에서 박사과정생 5명과 박사후연구원 3명 을 모집해 2027년 10월부터 4년간 한 팀으로 운영 지금 연구 목표로 삼을 만한 랭글랜즈 추측도 연구실이 문을 열 때쯤엔 이미 증명됐을 수 있어, 특정 난제 해결을 목표로 정하지 않음 AI로 증명한 정리의 수보다 사람이 어려운 수학을 이해하고 설명하는 능력 을 키우는 데 초점을 맞춤 학생들은 Lean으로 수학을 형식화하거나 전문가가 사라…",
+    "published": "2026-12-25T10:41+09:00",
+    "topics": [
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+    "summary": "\"요즘 그 에이전트 예전만 못한 것 같다\"는 얘기가 몇 달마다 나오는데, 근거가 체감뿐이라 매번 결론이 안 납니다. 공개 리더보드도 남의 코드로 잰 결과라서 제 코드에는 답이 안 됐습니다. 그래서 제 저장소 git 히스토리를 벤치마크로 바꿔주는 CLI를 만들어봤습니다. 과제 추출 : 소스와 테스트를 같이 바꾼 커밋을 찾아서, 그 테스트가 부모 커밋에서 실패하고 해당 커밋에서 통과하는지 확인합니다. 통과한 커밋만 과제가 됩니다. 실행 : 히스토리 없는 부모 커밋 사본에서 에이전트(Claude Code, Codex, Antigravit…",
+    "published": "2026-12-25T10:23+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
+    "summary": "암스테르담 지방법원이 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단 하라고 명령함 법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라 안경인지 직접 확인해야 하는 부담 을 떠안는다고 판단함 Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU 일반개인정보보호규정(GDPR)을 위반했다고 판단함 Meta는 스마트 안경에 찍힌 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 사용해서도 안 됨 2027년 1월 18일부터 명령을 위반하면 하루…",
+    "published": "2026-12-25T09:51+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=39653&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
+    "summary": "한 게임 개발자에 따르면 Sound 업데이트 이후 Codex가 코드로 새 곡을 만드는 요청을 거절 함 이전에는 Codex와 함께 만든 Python 작곡 엔진으로 게임 사운드트랙용 창작곡 22곡을 완성함 새 Sound 플러그인의 SKILL.md 에는 악보 작성, MIDI, 코드 기반 음향 합성을 포함해 어떤 방식으로도 직접 작곡하지 말라는 지침이 있음 Codex는 플러그인을 불러오지 않아도 세션에 별도로 설정된 작곡 금지 지침 을 따라야 한다고 답함 개발자는 OpenAI의 Sound 생성기가 완성된 오디오 파일만 제공해 기존 엔진의…",
+    "published": "2026-12-25T09:50+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39650&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39650&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
+    "summary": "사진 한 장에서 객체의 위치와 윤곽, 글자, 공간 관계 를 함께 읽어 앱이나 다른 언어 모델이 처리할 수 있는 구조화된 데이터로 반환 약 5,130만 개의 파라미터에 Cactus의 2비트 양자화 를 적용해 모델 파일을 약 22MB로 압축 객체마다 위치를 사각형으로 표시하거나 실제 윤곽을 따라 픽셀 단위로 영역을 구분 이미지 속 글자를 읽고 각 텍스트 영역의 위치와 감지 점수도 함께 제공 영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 네덜란드어, 폴란드어를 지원하며 문자 인식은 라틴 문자로 한정 미리 선택지를 주고 사진에 가장 잘…",
+    "published": "2026-12-25T09:10+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+    "summary": "OpenAI의 Skydive 처럼 사용자의 화면을 실시간으로 보면서 음성이나 텍스트로 지시한 작업을 대신 수행하는 AI 에이전트 말을 다 끝내기 전에도 작업을 시작 할 수 있도록 음성 인식 중간 결과를 분석하고, 모델이 생성하는 명령어를 한 줄씩 즉시 실행 복잡한 작업 계획은 대형 모델에 맡기고, 명령이 끝났는지, 작업이 완료됐는지, 위험한 행동인지 등은 빠른 소형 모델이 판단 스크롤, 탭 전환, 확대, 앱 실행 등 자주 사용하는 명령은 모델 호출 없이 약 1ms 만에 처리 4가지 조작 모드 지원 Dry-run - 실제로 클릭하지…",
+    "published": "2026-12-25T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
+    "summary": "한글 이름으로도 검색되는 무료 SVG 아이콘 10,000종을 공개했습니다. 가입·로그인·API 키 없이 https://icon.jhu.kr/ 에서 바로 찾아볼 수 있고, 선형과 채움형을 합쳐 SVG 20,000개를 MIT 라이선스로 내려받거나 API로 불러올 수 있습니다. 만든 이유는 한글로 아이콘을 찾기가 어려워서입니다. 무료 아이콘 세트는 대부분 파일 이름과 검색어가 영어라서 '기도손', '장바구니'처럼 먼저 떠오르는 말로는 잘 찾히지 않았습니다. 그래서 10,000종에 한글 검색어를 붙이고, 한글이나 영어 어느 쪽으로 쳐도 같…",
+    "published": "2026-12-25T08:48+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
+    "summary": "OpenAI가 ChatGPT의 Work와 Codex에 텍스트로 효과음, 환경음, 연주곡, 음성 을 생성해 게임·영상·애니메이션에 입히는 기능을 추가함 여러 추론 모델이 오디오 생성 전용 모델 Sound 를 호출하며, GPT-6.3 Astra 는 영상과 소리를 함께 이해해 화면 속 움직임에 효과음을 맞출 수 있음 장면 내내 빗소리를 깔고 번개가 칠 때 천둥이 울리게 한 뒤, 빗소리만 줄이거나 천둥을 2초 늦추는 식으로 조정 가능 여러 소리를 겹쳐 고음질 스테레오 로 구성할 수 있으며, 진행 중인 프로젝트에 소리를 추가하거나 처음부터…",
+    "published": "2026-12-25T08:30+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39644&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39644&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "OpenAI Codex와 ChatGPT, Sound 도입 후 MIDI·악보·코드로 작곡해 달라는 요청 거부",
+    "summary": "OpenAI가 12월 23일 사운드 생성 기능 Sound 를 도입한 뒤, Codex와 ChatGPT가 MIDI·악보·코드로 새 곡을 만드는 요청 을 거부한다는 보고가 잇따름 기존 곡을 재현해 달라는 요청이 아니어도 거부하며, Codex에서 Sound를 꺼도 플러그인을 다시 설치하라고 안내하는 사례가 나옴 Sound로 만든 오디오만으로는 작업 중인 곡에서 특정 악기의 음표 하나를 고치거나 게임 속 상황에 따라 악기별로 연주를 바꾸기 어려움 외부 MIDI 플러그인을 직접 지정해도 사용자가 음을 정해 주면 MIDI를 만들지만, 분위기만…",
+    "published": "2026-12-25T07:33+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+    "summary": "AI 에이전트가 생성한 코드를 안전하게 실행하기 위한 샌드박스 기술로, Firecracker는 샌드박스마다 독립된 Linux 커널을 실행 하고 gVisor는 사용자 공간에서 Linux 시스템 호출을 처리 작업마다 패키지를 설치하고 데이터베이스나 Docker Compose 환경을 띄워야 하는 에이전트에는 Linux 호환성이 높은 Firecracker 가 적합 사용하는 도구가 정해져 있고 호환성 검증을 마쳤거나, KVM 없는 클라우드 VM이나 Kubernetes, NVIDIA GPU를 사용해야 한다면 gVisor 가 유리 E2B, AW…",
+    "published": "2026-12-25T05:35+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+    "summary": "AI 연구자와 비영리 단체, 기술 기업들이 새로 출범할 미국 의회에 오픈소스 AI의 가치를 알리고 규제 대안을 제시하기 위해 연합을 구성 중 핵심 우군인 Nvidia와 Jensen Huang이 조사와 의회 감시를 받는 가운데, 막대한 자금력을 갖춘 Anthropic과 OpenAI의 정책 영향력에 맞서려는 움직임 이들이 반대하는 TRACE Act 는 중국 등 미국 적대국의 특정 AI 모델을 올리거나 내려받는 이용자의 신원을 플랫폼이 확인하도록 하는 초당적 하원 법안 Hugging Face CEO Clément Delangue는 AI…",
+    "published": "2026-12-25T04:32+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39640&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-25",
+    "title": "AMD RDNA3 GPU용 Metal 드라이버를 갖춘 Arm 해킨토시",
+    "summary": "Jeff Geerling이 Apple Silicon 없이 Thelio Astra 워크스테이션에서 macOS 27을 직접 부팅하고 Raspberry Pi 5에서도 가상화 없이 macOS를 구동함 직접 개발한 Arm용 Metal 드라이버 Windfall 로 Apple이 지원한 적 없는 일부 RDNA3 GPU를 비롯해 여러 세대의 AMD 외장 GPU를 활용할 수 있음 XNU 커널의 64코어 제한을 수정해 128코어 중 126개를 활성화하고, HPL 벤치마크의 CPU FP64 연산에서 Linux의 128코어와 대등한 성능을 기록함 Thel…",
+    "published": "2026-12-25T03:36+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://arxiv.org/abs/2612.37771": {
+    "link": "https://arxiv.org/abs/2612.37771",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-25",
+    "title": "Decision Assistants",
+    "summary": "arXiv:2612.37771v1 Announce Type: new Abstract: As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequ…",
+    "published": "2026-12-24T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.37846": {
+    "link": "https://arxiv.org/abs/2612.37846",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-25",
+    "title": "Evaluating Language Instruction Adherence in Open-Weight LLMs for Indic Languages",
+    "summary": "arXiv:2612.37846v1 Announce Type: new Abstract: Multilingual text generation requires both task fulfillment and compliance with the requested response language. We evaluate language instruction adherence and linguistic quality in five open-weight large language models across six Indic languages, fou…",
+    "published": "2026-12-24T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.37883": {
+    "link": "https://arxiv.org/abs/2612.37883",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-25",
+    "title": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset",
+    "summary": "arXiv:2612.37883v1 Announce Type: new Abstract: Alignment of large language models (LLMs) depends on human preference data, yet almost none exists for African languages. We present HausaPref, a pilot preference dataset for Hausa: 400 everyday prompts in eight categories, each with two responses gene…",
+    "published": "2026-12-24T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "프롬프트·활용법",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.37895": {
+    "link": "https://arxiv.org/abs/2612.37895",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-25",
+    "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+    "summary": "arXiv:2612.37895v1 Announce Type: new Abstract: Verifying LLM-agent claims against fixed evidence typically pairs a sentence selector with a stronger verifier. We ask when a higher selection score actually lowers total verification loss. Across four complementary audits, we show that the answer depe…",
+    "published": "2026-12-24T14:00+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38005": {
+    "link": "https://arxiv.org/abs/2612.38005",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-25",
+    "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
+    "summary": "arXiv:2612.38005v1 Announce Type: new Abstract: Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81…",
+    "published": "2026-12-24T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38009": {
+    "link": "https://arxiv.org/abs/2612.38009",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-25",
+    "title": "Reasoning in Large Language Models Causes More Utilitarian Judgments",
+    "summary": "arXiv:2612.38009v1 Announce Type: new Abstract: Does the human dual-process finding that reasoning increases utilitarian moral judgment extend to large language models (LLMs)? I ran the 40-item Simpson and Nash (2024) self- and other-sacrificial moral dilemma battery against 136 open-weight LLMs. In…",
+    "published": "2026-12-24T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38201": {
+    "link": "https://arxiv.org/abs/2612.38201",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-25",
+    "title": "Is the Model to Blame? Auditing Column Errors in Text-to-SQL",
+    "summary": "arXiv:2612.38201v1 Announce Type: new Abstract: Text-to-SQL models are evaluated by comparing the result of each generated query with that of a single reference query, so any difference is counted as an error of the model. However, when a generated query uses a different column from the reference, t…",
+    "published": "2026-12-24T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://arxiv.org/abs/2612.38250": {
+    "link": "https://arxiv.org/abs/2612.38250",
+    "source": "arXiv cs.CL",
+    "first_seen": "2026-12-25",
+    "title": "CTLR-Bench: Evaluating Large Language Models Across Clinical Trial Lifecycle Research",
+    "summary": "arXiv:2612.38250v1 Announce Type: new Abstract: Large language models perform strongly on isolated biomedical tasks, but existing benchmarks cover task subsets without jointly assessing operational, regulatory, statistical, and reporting judgments across clinical trial workflows. Here we introduce C…",
+    "published": "2026-12-24T14:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "RAG·평가",
+      "연구"
+    ]
   }
 }
