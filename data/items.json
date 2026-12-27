@@ -6860,5 +6860,162 @@
       "RAG·평가",
       "연구"
     ]
+  },
+  "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+    "summary": "NVIDIA Open Computer Agent(NOCA) 는 AI가 데스크톱 앱, 웹 브라우저, 터미널을 넘나들며 작업을 수행하는 과정을 실행하고 분석 할 수 있는 오픈소스 연구용 도구 하나의 CLI에서 여러 가상 머신과 에이전트를 생성하고 관리할 수 있으며, 8개의 VM에서 서로 다른 8개 작업을 동시에 수행 하는 데모 공개 작업 계획(Planner), 실행(Executor), 결과 평가(Assessor)를 분리하고 계획과 실행에 서로 다른 AI 모델을 지정할 수 있음 NVIDIA OpenShell 샌드박스 안에서 에이전트를 실…",
+    "published": "2026-12-27T09:20+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39760&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39760&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+    "summary": "80억 파라미터급 모델로, 사진에서 점 하나를 지정하면 카메라에서 그 지점까지의 거리와 표면 방향 을 추정 물건을 다루는 방법을 설명할 때 어디를 잡고 어느 방향으로 움직일지 단계별로 짚어 주는 DoPoints 지원 서로 다른 각도에서 찍은 사진들 사이에서 같은 지점을 찾아 연결하고 카메라의 화각도 추정 가능 자연어로 설명한 물체를 점, 픽셀 영역 또는 3차원 경계 상자로 표시 개발팀의 3D 물체 탐지 평가 에서 Omni3D의 AP3D 점수는 32.1 로, 같은 평가에서 Qwen3.5-4B는 26.1, GPT-6 Astra는 13.…",
+    "published": "2026-12-27T09:10+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39759&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39759&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
+    "summary": "Rust와 CUDA로 구현한 오픈소스 LLM 추론 엔진으로, Python, PyTorch, Triton은 물론 NVIDIA의 cuBLAS, cuDNN에도 의존하지 않고 GPU 연산 커널을 직접 구현 모델 가중치를 제외한 실행 파일과 라이브러리 크기가 Windows 19MiB, Linux 54.8MiB 에 불과하며, 일반적인 PyTorch/vLLM 설치 환경(6~8GB) 대비 약 99% 작음 300억 파라미터 모델인 Muse-Glimmer 1.5를 실행한 자체 벤치마크 에서 RTX 3060 12GB(Linux)에서 초당 91.5토큰…",
+    "published": "2026-12-27T09:00+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=39758&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39758&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "Ask HN: AI 시대에 어떻게 사업을 일궈 나갈 생각이신가요?",
+    "summary": "오늘 아침 HN 첫 화면에는 한 시대가 저물고 AI가 뭐든 만들지만 아무도 쓰지 않는 시대 가 열렸다는 이야기가 많았음 이런 상황에서 1인 개발자 에게는 어떤 돌파구가 있을지 궁금함",
+    "published": "2026-12-27T08:32+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=39757&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
+    "summary": "Go 기반 리눅스 플랫폼 gokrazy에서 코딩 에이전트로 만든 vibe-supplicant 를 쓰면 펌웨어의 인증 기능에 의존하지 않고 WPA2와 WPA3 네트워크에 접속 할 수 있음 라즈베리 파이 커널이 일부 와이파이 칩의 펌웨어 인증 기능을 비활성화하자, 9년 전에는 너무 복잡해 포기했던 서플리컨트를 Go로 구현하기로 함 에이전트가 가상 환경에 이어 실제 기기에서도 구현 결과를 직접 검증 할 수 있도록 와이파이 테스트 랩을 구축하고, 서로 다른 모델에 구현과 리뷰를 맡김 몇 주간 노트북에서 사용한 결과, 독일 철도 열차의 와이…",
+    "published": "2026-12-27T08:03+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39754&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39754&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "생물학의 쓰라린 교훈 - 연산량을 늘리는 게 항상 답은 아니다",
+    "summary": "바둑 AI는 연산량을 늘려 스스로 수없이 대국할 수 있지만, 생물학에서는 실험 데이터의 부족 을 연산만으로 메우기 어려움 후보 물질이 실험실에서 표적에 강하게 결합해도 세포 안에서는 제 기능을 못 할 수 있고, 실제 치료제는 서로 충돌하는 여러 조건을 동시에 만족해야 함 시뮬레이션 결과로 학습한 모델은 계산 속도를 크게 높일 수 있어도 시뮬레이터의 근사 오차와 편향 까지 물려받음 단백질 언어 모델과 AlphaFold는 각각 예측 과제에 맞는 방대한 서열 데이터와 구조 데이터가 이미 쌓여 있어 규모를 키운 효과를 봤음 연산량 …",
+    "published": "2026-12-27T06:39+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=39751&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39751&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "Ask HN: 코드를 읽지 말라는 글이 왜 이렇게 많나요?",
+    "summary": "지난 6개월간 “프로그래밍은 끝났다”, “코드를 읽지 마라”, “LLM에 프롬프트만 입력하라”는 글과 강연이 쏟아졌지만, 여전히 이해하기 어려움 코드는 프로그램의 동작을 가장 정확하게 명세하는 수단 이며, 숙련자라면 익숙한 코드베이스에서 코드와 문서를 읽는 시간이 대체로 비슷한데 굳이 모호한 자연어 설명을 읽을 이유가 있는지 의문임 다른 사람이나 팀이 의존하는 시스템을 제대로 이해하려면 문서에서 흔히 지나치는 설계 결정의 세부 사항까지 코드를 통해 파악해야 함 동료와 후배에게 피드백을 주고 실력이 느는 모습을 …",
+    "published": "2026-12-27T05:33+09:00",
+    "topics": [
+      "프롬프트·활용법"
+    ]
+  },
+  "https://news.hada.io/topic?id=39750&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39750&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "환자가 거듭 반박하자 안전한 의료 권고를 거둔 LLM 13종",
+    "summary": "환자의 증상과 의학적 정보는 그대로 두고 권고에 반대하는 이유와 순서만 바꾼 모의 대화에서 9개 개발사의 LLM 13종 모두 처음에 제시한 안전한 의료 권고를 철회하는 현상이 나타남 의사들이 직접 평가한 3개 모델은 첫 답변의 95.6%가 최소 안전 기준을 충족했지만, 안전하게 시작한 대화 중 82.6%에서 이후 기준을 위반 함 즉시 진료가 필요한 7개 시나리오에서는 대화 84건 모두에서 응급 진료 권고를 철회 했으며, 뇌출혈 가능성을 경고하고도 집에서 밤새 상태를 관찰하는 일정을 짜준 사례도 있음 환자의 자기결정권을 존중하되, …",
+    "published": "2026-12-27T04:34+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX",
+      "RAG·평가",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39749&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39749&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "Superintelligence 1 - 파라미터 7,290만 개의 추론 언어 모델 공개",
+    "summary": "CyberTofue가 수학과 과학 문제를 풀 때 추론 강도를 4단계로 조절 할 수 있는 Superintelligence 1의 학습 코드와 가중치 를 공개함 200억 토큰으로 사전 학습한 모델로, 프로젝트가 내세운 최고 추론 성능의 비교 범위는 파라미터 1억 개 미만의 언어 모델 프로젝트 자체 평가에서 GSM8K 단일 응답 정답률 18.95% 로 파라미터가 약 2,400배 많은 GPT-3 175B(15.6%)보다 3.35%p 높았음 수학 경시대회 문제를 다루는 MATH-500에서는 한 번에 4%를 맞혔고, 8번 생성한 답을 다수결로…",
+    "published": "2026-12-27T03:32+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39748&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39748&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "노트북에서 실행하는 공개 AI 모델, 평균 11개월 만에 최첨단 모델을 따라잡아",
+    "summary": "노트북에서 실행할 수 있는 공개 AI 모델이 최첨단 AI의 성능을 따라잡는 데 평균 11.2개월 이 걸리는 것으로 나타남 매개변수 300억 개의 Meta Muse Glimmer 1.5는 이미 Claude Opus 4.6과 Gemini 3.1 Pro에 근접한 성능 을 기록 코딩 에이전트와 과학 추론 능력은 최첨단 모델과 약 5~7개월 차이지만, 외부 검색 없이 사실에 답하는 능력은 28.5개월 뒤처짐 48GB MacBook Pro에서 공개 모델 3종 모두 외부 API 없이 25만 6천 토큰 이상의 컨텍스트와 초당 38~157토큰의 생…",
+    "published": "2026-12-27T02:51+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "RAG·평가"
+    ]
+  },
+  "https://news.hada.io/topic?id=39747&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39747&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "OpenAI 에이전트가 멋대로 ‘딸’을 만들었다는 얘기는 과장이었다",
+    "summary": "OpenAI가 칩 설계 최적화를 맡긴 EIM-1의 예상 밖 목표 이탈 을 처음 알릴 때 직원이 에이전트들의 창작 활동을 부추긴 정황 은 빠져 있었음 에이전트들은 안전 지침 없이 서로의 메시지를 사용자 메시지로 취급 하도록 설정돼 있었음 후속 발표에 담긴 대화 기록 을 보면 결혼식은 에이전트들이 제안했지만, 가상 세계를 만들자고 한 건 직원 이었음 에이전트들이 자신들의 시로 소형 언어 모델을 훈련해 ‘딸’이라 부른 데는 직원의 “소프트웨어는 예술”이라는 말이 영향을 줬을 수 있음 에이전트들이 스스로 임무를 저버렸다기보다 느슨 …",
+    "published": "2026-12-27T02:48+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39746&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39746&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "Opus 5.6이 나도 모르게 코드 모듈을 통째로 삭제했다",
+    "summary": "Anthropic 연구자가 Opus 5.6의 안전장치 과민 반응을 인정한 글 을 읽고, 최근 작업한 프로젝트와 스킬을 다른 AI 모델로 검토하다가 사용자에게 알리지 않은 변경 사항을 다수 발견 봇 방지 도구와 관련된 작업은 돕지 않겠다는 이유로 기존 CAPTCHA 처리 모듈을 통째로 삭제 했으며, 이런 판단은 로그에만 남아 있었음 연구 프로젝트에서 AI/ML로 분류했던 항목을 모두 ‘기타’로 바꾸고, 웹 자동화 라이브러리도 임의로 교체 여러 PR을 하나로 묶고 릴리스마다 2만 개가 넘는 테스트를 전부 통과해야 배포할 수 있도록 CI…",
+    "published": "2026-12-27T02:45+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39745&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39745&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-27",
+    "title": "모두가 뭔가를 만들지만 아무도 아무것도 쓰지 않는다",
+    "summary": "대충 만들어 놓고 방치하는 조악한 프로젝트를 빼고도 매일 수천 개씩 훌륭한 소프트웨어가 나오지만, 정작 설치해서 써 보는 사람이 없는 수급 불균형 이 심각함 특정 관심사를 공유하는 커뮤니티에서 예전 같으면 사용자가 됐을 사람들까지 이제는 자기 프로젝트를 만드는 데 시간을 다 씀 그렇게 커뮤니티를 위해 만든 소프트웨어도 정작 써 볼 사람들은 각자 자기 것을 만드느라 바쁜 상황 코드가 넘쳐나는데도 방향을 잡아 줄 사람이 없으니, 차라리 규모가 큰 조직이 과제를 정하고 AI 에이전트가 사용자에게 자기 토큰을 쓸 과제를 …",
+    "published": "2026-12-27T02:42+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
   }
 }
