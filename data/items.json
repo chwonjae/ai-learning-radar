@@ -7017,5 +7017,154 @@
     "topics": [
       "에이전트·개발 도구"
     ]
+  },
+  "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": {
+    "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-28",
+    "title": "Endings and Beginnings",
+    "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are mo…",
+    "published": "2026-12-27T20:54+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://simonwillison.net/2026/Dec/27/hn-51072289/": {
+    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "source": "Simon Willison",
+    "first_seen": "2026-12-28",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: th…",
+    "published": "2026-12-27T19:05+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "summary": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다. 저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시 열어야 하고 Claude Code 세션 중에 뭐가 나를 기다리는지 찾는 것도 번거로워서 만들었습니다. 앱을 끄거나 맥을 재부팅해도 창, 워크스페이스, 탭, 폴더가 돌아옵니다. Claude Code를 쓰던 탭은 대화까지 이어집니다 탭마다 Claude가 일하는 중인지, 물어보는 중인지, 쉬는 중인지 보입니다. 끝나거나 질문하면 알림이 오고, 누르면 그 탭으로 갑니다 Claude…",
+    "published": "2026-12-28T10:21+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+    "summary": "AI 에이전트가 요구사항 분석부터 배포까지 맡는 소프트웨어 공장 에서는 수많은 해법을 시험하되 최종 코드에는 꼭 필요한 변경만 남겨야 함 PR이 100배, 1,000배로 늘면 어떻게 리뷰할지 논의하기 전에 매일 그만큼 코드를 바꿀 만한 일이 있는지부터 따져봐야 함 좋은 제품을 만드는 데 필요한 기능을 고르는 안목과 사용자가 중요하게 여기는 것을 읽는 감각 은 코드를 더 많이 쓴다고 생기지 않음 대규모 재작성이나 신규 프로젝트 초기에는 코드가 많이 필요할 수 있지만, 대형 기술 기업의 업무 대부분은 이미 성공한 프로젝트를 꾸 …",
+    "published": "2026-12-28T09:50+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "summary": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명할 권한은 없기 때문 사람 3명과 에이전트 20여 개가 일하는 SaaStr에서는 에이전트가 실제 데이터로 제품을 시험해 추천하면 상위 두 후보 안에서 거의 모든 구매가 결정됨 매출을 총괄하는 에이전트 10K는 전환 실적을 제시하지 않고 여러 달 약정을 요구한 업체를 12시간 안에 후보에서 제외했고, 업체는 협상할 기회조차 얻지 못함 1년 치…",
+    "published": "2026-12-28T09:40+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "summary": "구글이 2026년 한 해 동안 소개한 AI 활용 팁과 프롬프트 70가지 를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리 Chrome에서는 반복해서 쓰는 프롬프트를 Skills 에 저장해 여러 탭에 적용하고, Sheets에서는 웹에서 조사한 자료로 최대 3,000개 셀을 한 번에 채우고 셀별로 출처 확인 가능 Gemini 앱에서는 대화와 파일, 프로젝트별 지침을 노트북에 모으고, Agent 에 일정 정리와 메일 초안 작성을 맡긴 뒤 같은 대화에서 다른 질문도 가능 개발자는 Antigravity의 /swar…",
+    "published": "2026-12-28T09:30+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "프롬프트·활용법"
+    ]
+  },
+  "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+    "summary": "인스타/틱톡/유튜브/X/쓰레드/링크드인/레딧 등 10개 이상의 플랫폼에서 영상이나 이미지 게시물 링크를 가져와 자신의 제품이나 주제에 맞게 재구성 하는 도구 참고 영상의 화면 구성, 전개 방식, 편집 리듬과 움직임을 분석 하고 새로운 인물이나 제품, 소재를 적용해 영상을 제작 이미지 게시물은 원본의 레이아웃을 참고 해 자신의 문구와 이미지로 여러 장의 카드뉴스나 캐러셀을 만들 수 있음 게시물의 각 요소를 코드로 표현 해 결과물과 함께 계속 수정할 수 있는 프로젝트를 제공 AI 에이전트와 대화를 이어가며 수정하거나 내장 편 …",
+    "published": "2026-12-28T09:20+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "Rust의 LLM 기여 정책은 제대로 작동하지 않는다",
+    "summary": "Rust 프로젝트가 LLM으로 작성한 코드를 제출할 때 미리 리뷰어를 구하도록 한 건 기존 관행을 명문화하는 데 그쳤다는 비판 사전 협의 없이 올라온 변경은 무시되거나 거절되지만, 기여자를 돌려보내기 아쉽거나 변경이 중요하다고 판단하면 제출 후에 리뷰를 자청하는 사람도 있음 정기적으로 리뷰를 맡는 사람 대부분 은 직접 LLM을 즐겨 쓰더라도 LLM이 기여 과정에 미치는 영향에는 부정적이라는 관찰 프로젝트에서 가장 바쁜 구성원 4명에게 정책 논의를 맡기고 만장일치를 요구한 탓에 결정뿐 아니라 논의 자체도 정체됐다는 지적 …",
+    "published": "2026-12-28T09:07+09:00",
+    "topics": [
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "Anarlog - 회의 봇 없이 녹음부터 요약까지 내 컴퓨터에서 처리하는 오픈소스 AI 노트",
+    "summary": "Granola 의 오픈소스 대안으로, 화상 회의에 봇을 초대할 필요 없이 컴퓨터에서 직접 오디오를 캡처해 회의 내용을 기록 음성 인식과 회의록 요약에 사용하는 AI 모델을 각각 선택 할 수 있어, 두 작업 모두 자신의 컴퓨터에서 처리하거나 외부 API와 조합 가능 회의 중 직접 작성한 메모와 녹취록을 바탕으로 AI가 제목과 요약을 생성 하고, 회의 내용에 대해 질문할 수 있음 한국어 UI 제공, 애플 실리콘 맥에서는 Apple Speech로 한국어, 영어, 일본어 등 10개 언어 중 하나를 선택해 실시간 받아쓰기 가능 내장 Whis…",
+    "published": "2026-12-28T09:00+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39822&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39822&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "AI 기업의 채무불이행에 대비하는 비용이 사상 최고치로 급등",
+    "summary": "Oracle, Amazon, Nvidia 등 주요 AI 기업의 채무불이행에 대비하는 신용부도스와프(CDS) 프리미엄이 사상 최고치 를 기록함 5년물 CDS 기준으로 채권 1,000만 달러당 보장 비용이 Oracle은 연 42만 달러, CoreWeave는 연 140만 달러 를 넘어섬 AI 기업들이 빚을 내 사들인 설비의 가치는 떨어지는데, AI로 투자비를 회수할 만큼 수익을 낼 수 있을지는 불확실함 채무불이행 우려뿐 아니라 소수 AI 기업에 투자가 집중된 금융사들의 위험 관리 수요도 CDS 가격을 끌어올림 2026년 하이퍼스케일러 관…",
+    "published": "2026-12-28T08:32+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "AI가 바꾼 1인 개발의 미래 - 10년간 100만 달러를 벌고도 인디 해킹을 떠나는 이유",
+    "summary": "10년간 소프트웨어를 팔아 100만 달러 넘게 벌었지만, 한때 연 30만 달러를 넘던 개인 프로젝트 수입이 2026년에는 약 6만 5천 달러로 감소 AI가 코드를 대신 작성하면서 웹 앱 개발용 코드베이스를 판매하는 SaaS Pegasus의 연 매출은 2년 전 정점 대비 80% 감소 AI로 제품을 만드는 데는 몇 시간이면 충분하지만, AI가 쏟아내는 홍보물 사이에서 고객의 관심을 얻기는 오히려 더 어려워짐 꾸준히 성장하는 사업을 만드는 대신 AI가 해당 시장을 없애기 전에 유행을 좇아 최대한 벌어들이는 방식 으로 바뀐 인디 해킹에 흥…",
+    "published": "2026-12-28T07:37+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+    "summary": "코딩 에이전트에서 read , write , edit 를 제거하고 Bash만으로 파일을 다루게 해도 GPT와 Claude 모델 4개가 동일한 과제 120회를 모두 통과함 전용 도구를 함께 제공했을 때와 성공률은 같았으며, Bash만 사용하면 모델별 평균 입력 토큰이 20~38% 감소 네 가지 도구를 모두 제공한 120회 실험에서 파일을 읽는 read 도구는 단 한 번도 호출되지 않음 실제 ytimesy 에이전트 구성에서 GPT-6.3 Astra는 Bash만 사용하자 입력 토큰 59%, 소요 시간 53%, 비용 46% 감소 개발자 본…",
+    "published": "2026-12-28T06:53+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-28",
+    "title": "인텔, 480GB 메모리를 지원하는 공랭식 AI 추론 GPU D270 성능 공개",
+    "summary": "인텔이 최대 480GB LPDDR5X 메모리와 350W 전력 한도 를 갖춘 AI 추론 전용 GPU D270의 초기 성능을 공개 표준 PCIe 카드와 공랭식 설계를 채택해 기존 데이터센터에 설치할 수 있으며, PyTorch와 vLLM, SGLang 등 기존 오픈소스 프레임워크를 지원 인텔 자체 시험에서 160GiB 메모리를 탑재한 D270 시제품 한 장으로 Qwen4-35B-A3B를 실행해 동시 요청 합산 초당 2,000토큰 이상 을 생성 대화형 추론에서는 출력 토큰당 평균 지연 시간을 8ms 미만으로 유지하면서 합산 초당 1,000…",
+    "published": "2026-12-28T06:41+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
   }
 }
