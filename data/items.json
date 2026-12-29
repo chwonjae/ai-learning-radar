@@ -7166,5 +7166,130 @@
     "topics": [
       "모델 출시·성능"
     ]
+  },
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": {
+    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "source": "Google AI 블로그",
+    "first_seen": "2026-12-29",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "published": "2026-12-29T01:00+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+    "summary": "LogoPure는 AI로 만든 로고 PNG를 브라우저에서 깔끔한 SVG와 실사용 파일 묶음(투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개)으로 변환해 주는 도구입니다. 회원가입이나 이메일 입력 없이 바로 로고 이미지를 올려 변환 결과를 미리보고, 원본과 확대 비교해 볼 수 있습니다. 제주에서 혼자 앱과 웹 툴을 만들고 있는 제작자입니다. 로고를 맡기자니 비용이 꽤 들어 ChatGPT나 Ideogram으로 직접 만들어 봤는데, 막상 사이트 헤더나 명함, 스티커에 쓰려니 배경이 안 빠지거나 확대하면 계단이 생기고,…",
+    "published": "2026-12-29T10:56+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39902&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "30년 만에 Linux와 오픈소스를 떠나 나만의 배포판을 만들기로 했다",
+    "summary": "1996년부터 SuSE, Debian, NixOS를 거쳐 30년간 Linux를 사용해 온 개발자가 Linux와 자유 오픈소스 소프트웨어(FLOSS)를 모두 떠나기로 결심 2027년부터 서버 두 대를 NetBSD로 이전할 계획으로, BSD 계열 가운데 AI가 생성한 코드에 가장 엄격한 정책을 적용한다고 판단해 선택 다만 NixOS처럼 원하는 시스템 상태를 설정 파일로 정의하는 선언적 구성 방식 은 포기할 수 없어 데스크톱과 홈랩은 당분간 NixOS를 유지 원하는 운영체제가 존재하지 않으니 패키지 관리자부터 선언적 시스템 구성 도구까지…",
+    "published": "2026-12-29T09:02+09:00",
+    "topics": [
+      "에이전트·개발 도구",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39899&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39899&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "Show GN: tinykey - 모바일 로컬추론 음성인식 키보드",
+    "summary": "안녕하세요, 이전에 vvrite 라는 음성인식 맥 앱을 만들었었습니다(https://news.hada.io/topic?id=27728). 어제 긱뉴스에서 소개해주신 tinyasr(https://news.hada.io/topic?id=39826) 을 테스트해 봤는데 너무 괜찮더라고요? 그래서 vvrite도 업데이트하고, 모바일버전도 만들었습니다. 무료로 구독없이 서버없이 전부 폰에서 돌아가는 음성인식 키보드 tinykey 입니다. 영상 보시면 아시겠지만 성능이 꽤 만족스럽습니다. 안드로이드는 출시되었고, 아이폰은 testflight…",
+    "published": "2026-12-29T08:48+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=39898&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "FastAPI에 FastMCP 기반 MCP 서버 기능 추가",
+    "summary": "FastAPI를 mcp 옵션과 함께 설치하면 app.mcp() 로 FastMCP 기반 MCP 서버 를 만들 수 있음 파이썬 함수에 @mcp.tool 을 붙이면 AI 애플리케이션이 도구를 발견하고 호출할 수 있음 의존성이 없는 함수에 데코레이터 두 개를 붙여 HTTP 엔드포인트와 MCP 도구로 동시에 등록 할 수 있음 FastAPI의 인증 의존성은 MCP 도구에 적용되지 않으므로 MCP 서버를 보호하려면 FastMCP 인증 제공자를 별도로 설정해야 함 두 프레임워크의 Depends() 를 하나의 Annotated 타입에 함께 선언하면…",
+    "published": "2026-12-29T08:43+09:00",
+    "topics": [
+      "에이전트·개발 도구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39897&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39897&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "Fraude - Anthropic의 각종 논란을 기록하는 ‘수치의 전당’",
+    "summary": "Anthropic을 둘러싼 정책 변경, 서비스 장애, 성능 저하, 과금 문제, 저작권 소송 등을 한곳에 모은 공개 아카이브 2023년 10월부터 2026년 12월까지 52건의 논란을 정책, 법률, 신뢰성, 품질, 안전 5개 분야 로 분류 경쟁사의 Claude 접근 차단, 구독 요금제 혜택 축소, Claude Code 성능 저하, 캐시 정책 변경에 따른 추가 과금 의혹 등을 기록 공식 발표와 법원 문서, 당사자의 GitHub 이슈 등 1차 자료 26건과 커뮤니티 보고 26건 을 구분하고 원문과 증빙 자료를 함께 제공 누구나 GitHu…",
+    "published": "2026-12-29T08:40+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "정책·안전"
+    ]
+  },
+  "https://news.hada.io/topic?id=39896&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39896&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "어차피 AI가 나를 대체한다면, 내 손으로 만들고 싶다 - DeepSeek 엔지니어의 회고",
+    "summary": "DeepSeek V4.1의 핵심 어텐션 커널을 개발한 엔지니어가 자신의 전문 기술을 AI에 가르치며 스스로 일자리를 잃을 날을 앞당기고 있는 심경 을 담은 연말 회고 2026년 상반기만 해도 세상에 못 짤 GPU 커널이 없다고 자신했지만, 불과 반년 만에 AI가 커널 설계와 구현까지 맡기 시작함 더 좋은 AI가 나올 때까지 푹 자면서 기다리자는 ‘큰잠 이론(Big Sleep Theory)’ 이 유행하지만, 정작 자신이 지금 일을 멈추면 그 AI도 세상에 나오지 못함 어차피 누군가 자신을 대체할 AI를 만든다면 태평양 건너편의 누군가…",
+    "published": "2026-12-29T08:37+09:00",
+    "topics": []
+  },
+  "https://news.hada.io/topic?id=39892&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39892&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "Claude Desktop의 숨은 기기 검사, 내 컴퓨터에서도 실행됐을까?",
+    "summary": "umber-finch-check 는 Claude Desktop이 남긴 로컬 기록과 로그만으로 기기 검사 모듈 Umber Finch의 실행 흔적 을 찾는 Python 스크립트 Umber Finch는 로그인 후 Anthropic 서버에서 키를 받아 컴퓨터 정보를 수집할 수 있던 암호화 모듈로, 20.3155.2에서 제거됨 검사 시작부터 모듈 활성화, 서버의 보고서 수락 여부 까지 구분하고 로그에 남은 영향 버전과 사용 시점을 표시함 네트워크를 사용하지 않고 파일만 읽으며, 로그 교체나 기록 삭제로 흔적이 남지 않을 수 있어 미탐지만으로…",
+    "published": "2026-12-29T07:36+09:00",
+    "topics": [
+      "모델 출시·성능"
+    ]
+  },
+  "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "Tell HN: 난 아직도 확신이 서지 않음",
+    "summary": "AI가 생성한 코드의 품질은 여전히 그리 뛰어나지 않다고 봄. 사람이 LLM이 쏟아내는 코드를 모두 이해하기는 어려우며, 자사 코드베이스를 제대로 모르는 상태 로는 어떤 기업도 오래 버티기 어렵다고 생각함 많은 기업이 아직은 AI 성능이 좋아지기 전부터 일하며 시스템의 동작 원리를 꿰고 있는 핵심 엔지니어들 덕분에 돌아간다고 봄 개발은 사람이 코드를 이해하면서 IDE에서 AI의 도움으로 버그와 오타를 찾고 아이디어를 구상하는 Cursor식 균형 으로 돌아갈 것으로 예상함. 지금도 이런 균형을 유지하는 기업이 있다면 결국 앞서갈 것으…",
+    "published": "2026-12-29T06:43+09:00",
+    "topics": [
+      "기업 도입·AX"
+    ]
+  },
+  "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "DeClaude - Claude 구독 해지와 다른 AI로의 이전을 돕는 커뮤니티 운동",
+    "summary": "Anthropic의 AI 연구 제한과 계정 정지 정책 등에 반발해 Claude 구독을 해지하고 다른 AI로 이전하자 는 커뮤니티 운동 Anthropic이 Opus 5.6에서 외부 사용자의 LLM 사전학습 연구를 제한하면서도 자사 내부 연구 모델은 제외한 것이 직접적인 계기 Yann LeCun도 “Time to DeClaude”라며 지지를 표했고, 일부 기업은 Claude Max 구독을 모두 해지했다고 밝힘 대체 AI 도구 비교, 프로젝트와 대화 데이터 이전, 구독 해지, 계정 정지 시 대응 방법 등을 안내 작업 기록과 스킬, 프로젝…",
+    "published": "2026-12-29T06:40+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "에이전트·개발 도구",
+      "기업 도입·AX",
+      "정책·안전",
+      "연구"
+    ]
+  },
+  "https://news.hada.io/topic?id=39888&utm_source=geeknews&utm_medium=rss&utm_campaign=news": {
+    "link": "https://news.hada.io/topic?id=39888&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews",
+    "first_seen": "2026-12-29",
+    "title": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안함",
+    "summary": "노벨 물리학상 수상자 제프리 힌튼이 ABC 뉴스 인터뷰 에서 최신 고성능 AI 모델의 가중치 공개를 금지 하되, 소스 코드 공개에는 반대하지 않는다고 밝힘 가중치를 공개하면 악의적인 사용자도 수억 달러에 달하는 초기 학습 비용 을 들이지 않고 모델을 내려받아 추가 학습할 수 있음 AWS CEO 는 가중치를 핵물질에 비유하는 데 반대하며, 소수의 민간 기업에만 AI 기술을 맡기는 것 역시 위험하다고 반박함 힌튼은 대형 AI 기업에도 신약 허가를 받는 제약사처럼 출시 전에 편익이 위험보다 크다는 점을 입증할 의무 를 부과하자고 제안함…",
+    "published": "2026-12-29T05:32+09:00",
+    "topics": [
+      "모델 출시·성능",
+      "기업 도입·AX"
+    ]
   }
 }
